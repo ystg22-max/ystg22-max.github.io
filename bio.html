@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="ko" data-lang="kr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="스튜디오 림의 모든 링크를 한곳에: 무료 사주노트 진단, 무료 3초 영상 시안 요청, BOOTH·Payhip·크몽·숨고 디지털 상품, B2B 브랜드 문의.">
+<title>스튜디오 림 · 링크 모음 (Link in Bio)</title>
+<style>
+
+:root{
+  --bg:#F6F0E2; --paper:#FFFDF7; --ink:#1F2A28; --muted:#5B6B66; --muted-2:#7A8983;
+  --teal:#163B36; --teal-2:#2F6F63; --gold:#C9A227; --gold-ink:#7A5E0F; --gold-soft:#FBF1D6;
+  --line:#E3D9C4; --line-2:#D9C98F; --radius:18px;
+  --shadow:0 10px 24px rgba(22,59,54,.08);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Noto Sans JP","Noto Sans CJK KR","Noto Sans CJK JP","Apple SD Gothic Neo","Malgun Gothic","Yu Gothic UI",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0; color:var(--ink); font-family:var(--font); line-height:1.55;
+  background:
+    radial-gradient(1100px 480px at 100% -10%, rgba(201,162,39,.18), transparent 62%),
+    radial-gradient(900px 520px at -10% 8%, rgba(47,111,99,.15), transparent 58%),
+    var(--bg);
+}
+h1,h2,h3,p,ul{margin:0;}
+ul{padding:0;list-style:none;}
+code{font-family:var(--mono);}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--gold); outline-offset:2px;}
+img,svg{display:block;}
+.wrap{width:100%; max-width:1080px; margin:0 auto; padding:0 16px;}
+
+/* top bar */
+.topbar{background:var(--teal); color:#F7F2E4; padding:10px 0;}
+.topbar-in{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;}
+.brand{display:flex; align-items:center; gap:10px; min-width:0;}
+.logo{width:42px; height:42px; flex:0 0 auto; border-radius:12px; background:var(--gold); display:flex; align-items:center; justify-content:center;}
+.brand-text{display:flex; flex-direction:column; min-width:0;}
+.brand-name{font-size:14px; font-weight:800; letter-spacing:.14em; line-height:1.2;}
+.brand-sub{font-size:11.5px; opacity:.86; line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.lang-switch{display:flex; gap:6px; flex:0 0 auto;}
+.langbtn{min-width:46px; min-height:44px; padding:0 10px; border-radius:999px; border:1px solid rgba(247,242,228,.4);
+  background:transparent; color:#F7F2E4; font-weight:800; font-size:13.5px; letter-spacing:.06em; cursor:pointer;}
+.langbtn[aria-pressed="true"]{background:var(--gold); color:#1B2A26; border-color:var(--gold);}
+
+/* hero */
+.hero{padding-top:26px; padding-bottom:4px;}
+.eyebrow{font-size:12px; font-weight:800; letter-spacing:.12em; color:var(--gold-ink); margin-bottom:10px;}
+.hero h1{font-size:clamp(28px,7vw,44px); line-height:1.18; font-weight:800; letter-spacing:-.01em; word-break:keep-all; white-space:pre-line;}
+.lead{margin-top:12px; font-size:16px; color:#3E4D49; max-width:62ch; word-break:keep-all;}
+
+/* jump nav */
+.jump{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:16px;}
+.jump-label{font-size:12px; font-weight:800; letter-spacing:.08em; color:var(--muted); margin-right:2px;}
+.jump-chip{min-height:44px; display:inline-flex; align-items:center; gap:6px; padding:0 14px; border-radius:999px;
+  background:var(--paper); border:1px solid var(--line); color:var(--ink); text-decoration:none; font-weight:700; font-size:13.5px;}
+.jump-chip b{color:var(--gold-ink); font-size:11.5px; letter-spacing:.04em;}
+
+/* layout */
+.layout{display:grid; grid-template-columns:minmax(0,1fr); gap:16px; margin-top:16px; align-items:start;}
+.main{display:flex; flex-direction:column; gap:16px; min-width:0;}
+.aside{min-width:0;}
+@media (min-width:960px){
+  .layout{grid-template-columns:minmax(0,1fr) 320px; gap:20px;}
+  .aside{position:sticky; top:16px;}
+}
+
+/* stage cards */
+.stage-card{position:relative; background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+  padding:20px 18px 20px 24px; box-shadow:var(--shadow); overflow:hidden;}
+.stage-card::before{content:""; position:absolute; left:0; top:0; bottom:0; width:6px; background:var(--accent);}
+.s1{--accent:#C9A227; --accent-soft:#FBF1D6; --accent-ink:#7A5E0F;}
+.s2{--accent:#2F6F63; --accent-soft:#E6EFEC; --accent-ink:#1F5A4F;}
+.s3{--accent:#B0603A; --accent-soft:#FBEAE1; --accent-ink:#8A4426;}
+.s4{--accent:#2E5C8A; --accent-soft:#E4ECF5; --accent-ink:#24496E;}
+.card-head{display:flex; align-items:center; gap:10px; flex-wrap:wrap;}
+.icon{width:36px; height:36px; border-radius:10px; background:var(--accent-soft); color:var(--accent-ink); display:flex; align-items:center; justify-content:center; flex:0 0 auto;}
+.step-pill{display:inline-flex; align-items:center; min-height:28px; padding:4px 10px; border-radius:999px;
+  background:var(--accent-soft); color:var(--accent-ink); font-size:12px; font-weight:800; letter-spacing:.08em;}
+.stage-card h2{margin-top:12px; font-size:22px; line-height:1.28; font-weight:800; word-break:keep-all;}
+.stage-card .desc{margin-top:6px; font-size:15px; color:#3E4D49; word-break:keep-all;}
+.facts{display:flex; flex-wrap:wrap; gap:6px; margin-top:12px;}
+.fact{font-size:12px; font-weight:700; color:#3E4D49; background:#F1EADB; border:1px solid var(--line); border-radius:999px; padding:4px 10px;}
+
+.cta-row{display:grid; grid-template-columns:1fr; gap:10px; margin-top:14px;}
+@media (min-width:560px){ .cta-row.two{grid-template-columns:1fr 1fr;} }
+.btn-primary,.btn-secondary,.store-btn{min-height:52px; width:100%; display:flex; align-items:center; justify-content:center; gap:8px;
+  padding:12px 16px; border-radius:14px; font-size:16px; font-weight:800; line-height:1.3; text-align:center; text-decoration:none; cursor:pointer;}
+.btn-primary{background:var(--teal); color:#F7F2E4; border:0;}
+.btn-primary:hover{background:#0F2C28;}
+.btn-secondary{background:var(--paper); color:var(--teal); border:1.5px solid var(--teal);}
+.btn-secondary:hover{background:#EEF4F1;}
+.note{margin-top:10px; font-size:12.5px; line-height:1.5; color:var(--muted); word-break:keep-all;}
+.note.disc{margin-top:14px; color:#4A3A0E; background:#FBF6E4; border:1px solid #E7D9A8; border-radius:10px; padding:8px 10px;}
+
+.store-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px;}
+.store-btn{flex-direction:column; align-items:flex-start; justify-content:center; gap:2px; text-align:left; min-height:66px;
+  padding:12px 14px; border:1.5px solid var(--line); border-radius:14px; background:#FFFFFF; color:var(--ink);}
+.store-btn:hover{border-color:var(--teal);}
+.store-top{display:flex; align-items:center; gap:6px; flex-wrap:wrap;}
+.store-name{font-size:15px; font-weight:800;}
+.store-badge{font-size:10px; font-weight:800; letter-spacing:.03em; background:var(--gold-soft); color:var(--gold-ink); border:1px solid #E0CD8F; border-radius:999px; padding:1px 6px; white-space:nowrap;}
+.store-sub{font-size:11.5px; line-height:1.35; color:var(--muted); font-weight:600; word-break:keep-all;}
+
+/* UTM builder */
+.utm{background:var(--teal); color:#EFE8D6; border-radius:var(--radius); padding:20px 18px; box-shadow:var(--shadow);}
+.utm h2{font-size:20px; line-height:1.3; color:#E8C869; font-weight:800; word-break:keep-all;}
+.utm .utm-desc{margin-top:6px; font-size:13.5px; line-height:1.5; opacity:.86; word-break:keep-all;}
+.utm-grid{display:grid; grid-template-columns:1fr; gap:12px; margin-top:16px;}
+@media (min-width:560px){ .utm-grid{grid-template-columns:1fr 1fr;} .utm-grid .span2{grid-column:1 / -1;} }
+.field label,.field .field-label{display:block; font-size:12px; font-weight:800; letter-spacing:.05em; color:#E8C869; margin-bottom:6px;}
+.field input,.field select,.field textarea{width:100%; min-height:48px; border-radius:12px; border:1px solid rgba(247,242,228,.30);
+  background:rgba(255,255,255,.10); color:#FFFDF7; padding:10px 12px; font:inherit; font-size:16px; color-scheme:dark;}
+.field select option{color:#1F2A28; background:#FFFDF7;}
+.field input::placeholder,.field textarea::placeholder{color:rgba(247,242,228,.6);}
+.utm-out{margin-top:14px;}
+.utm-code{display:block; min-height:52px; background:#0F2C28; border:1px solid rgba(232,200,105,.35); border-radius:12px;
+  padding:12px 14px; color:#E8C869; font-family:var(--mono); font-size:12.5px; line-height:1.55; word-break:break-all;}
+.utm-copy{width:100%; min-height:48px; margin-top:10px; border-radius:12px; border:0; background:#E8C869; color:#1B2A26; font-weight:800; font-size:15.5px; cursor:pointer;}
+.utm-copy:hover{background:#F2D98A;}
+
+/* channels aside */
+.channels{background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow);}
+.channels h2{font-size:17px; font-weight:800;}
+.ch-desc{margin-top:6px; font-size:13px; line-height:1.5; color:var(--muted); word-break:keep-all;}
+.ch-list{margin-top:10px;}
+.ch-item{display:flex; gap:10px; padding:10px 0; border-top:1px dashed var(--line);}
+.ch-item:first-child{border-top:0;}
+.ch-num{flex:0 0 auto; color:var(--gold-ink); font-weight:800; font-size:14px; line-height:1.5;}
+.ch-body{min-width:0; display:flex; flex-direction:column; gap:3px;}
+.ch-name{font-size:14.5px; font-weight:800; line-height:1.35;}
+.ch-name em{font-style:normal; font-weight:600; font-size:11.5px; color:var(--muted); margin-left:4px;}
+.ch-handle{display:inline-block; max-width:100%; font-size:11.5px; color:var(--teal); background:#EEF4F1; border:1px solid #D5E3DD;
+  border-radius:6px; padding:2px 6px; word-break:break-all;}
+
+/* footer */
+.foot{margin-top:28px; border-top:1px solid var(--line-2); background:#F1EADB; padding:22px 0 40px;}
+.foot-in{display:flex; flex-direction:column; gap:10px;}
+.foot-disc{font-size:12.5px; line-height:1.55; color:#4E5E59;}
+.foot-disc b{display:inline-block; font-size:11px; letter-spacing:.06em; color:var(--gold-ink); margin-right:6px;}
+.foot-brand{font-size:15px; font-weight:800; color:var(--teal); margin-top:6px;}
+.foot-meta{font-size:12px; line-height:1.5; color:var(--muted); word-break:keep-all;}
+
+/* modals */
+.modal{position:fixed; inset:0; z-index:100; display:flex; align-items:flex-end; justify-content:center;}
+.modal[hidden]{display:none;}
+.modal .overlay{position:absolute; inset:0; background:rgba(15,30,28,.58);}
+.sheet{position:relative; z-index:1; width:100%; max-width:540px; max-height:92vh; max-height:92dvh; overflow-y:auto; overscroll-behavior:contain;
+  background:var(--paper); border-radius:22px 22px 0 0; padding:18px 16px 22px; box-shadow:0 -12px 40px rgba(0,0,0,.28);}
+@media (min-width:640px){ .modal{align-items:center; padding:24px;} .sheet{border-radius:22px; padding:22px 20px 24px;} }
+.sheet-head{display:flex; align-items:flex-start; justify-content:space-between; gap:10px;}
+.sheet h2{font-size:19px; line-height:1.3; font-weight:800; word-break:keep-all;}
+.xbtn{width:44px; height:44px; flex:0 0 auto; border-radius:50%; border:1px solid var(--line); background:#fff; color:var(--ink); font-size:18px; cursor:pointer; line-height:1;}
+.sheet-desc{margin-top:8px; font-size:13.5px; line-height:1.5; color:#4E5E59; word-break:keep-all;}
+.sheet .field{margin-top:12px;}
+.sheet .field label,.sheet .field .field-label{color:var(--gold-ink);}
+.sheet .field input,.sheet .field select,.sheet .field textarea{border:1.5px solid #CFC5AE; background:#fff; color:var(--ink); color-scheme:light;}
+.sheet .field input::placeholder,.sheet .field textarea::placeholder{color:#9AA5A0;}
+.preview{min-height:120px; max-height:220px; overflow:auto; margin:0; padding:12px; border:1px solid var(--line); border-radius:12px;
+  background:#F1EADB; color:var(--ink); font-family:inherit; font-size:13px; line-height:1.5; white-space:pre-wrap; word-break:break-word;}
+.token-box{display:block; margin-top:12px; padding:14px; border:1px solid #D5E3DD; border-radius:12px; background:#EEF4F1; color:var(--teal);
+  font-family:var(--mono); font-size:15px; font-weight:700; word-break:break-all;}
+.sheet-actions{display:flex; flex-direction:column; gap:10px; margin-top:16px;}
+.btn-ghost{min-height:48px; width:100%; border:0; background:transparent; color:var(--muted); font-weight:700; font-size:15px; cursor:pointer;}
+
+/* toast */
+.toast{position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(16px); z-index:200; max-width:calc(100% - 32px);
+  background:var(--teal); color:#F7F2E4; padding:12px 18px; border-radius:999px; font-size:14px; font-weight:700; text-align:center;
+  opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease;}
+.toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
+
+@media (max-width:600px){
+  .topbar-in{flex-direction:column; align-items:stretch; gap:10px;}
+  .lang-switch{width:100%;}
+  .langbtn{flex:1 1 0;}
+}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto;} .toast{transition:none;} }
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <span class="logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M6 9c1.6-3 5.2-4.6 10-4.6S24.4 6 26 9c1.3 2.4 1.3 6.5 0 9.6-1.5 3.6-5.3 5.9-10 5.9s-8.5-2.3-10-5.9C4.7 15.5 4.7 11.4 6 9Z" fill="#163B36"/><circle cx="11.6" cy="15.2" r="3.1" fill="#FFFDF7"/><circle cx="20.4" cy="15.2" r="3.1" fill="#FFFDF7"/><circle cx="12.1" cy="15.5" r="1.35" fill="#163B36"/><circle cx="19.9" cy="15.5" r="1.35" fill="#163B36"/><path d="M16 17.6l2 2.6h-4l2-2.6Z" fill="#C9A227"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">STUDIO LIM</span>
+        <span class="brand-sub" data-i18n="brandSub">Wonkyu Lim (임원규) · Yabeom</span>
+      </span>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button id="lang-kr" class="langbtn" type="button" data-lang-btn="kr" aria-pressed="false">KR</button>
+      <button id="lang-en" class="langbtn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      <button id="lang-jp" class="langbtn" type="button" data-lang-btn="jp" aria-pressed="false">JP</button>
+      <button id="lang-es" class="langbtn" type="button" data-lang-btn="es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <p class="eyebrow" data-i18n="heroEyebrow">LINK IN BIO · KR · EN · JP · ES</p>
+  <h1 id="hero-title" data-i18n="heroTitle">스튜디오 림의 링크를
+한곳에 모았습니다.</h1>
+  <p class="lead" data-i18n="heroLead">무료 사주노트 진단, 무료 3초 영상 시안 요청, 디지털 상품 &amp; 서비스, B2B 브랜드 문의 — 4단계로 바로 이동하세요.</p>
+</div>
+
+<nav class="wrap jump" aria-label="Steps">
+  <span class="jump-label" data-i18n="jumpLabel">바로 가기</span>
+  <a class="jump-chip" href="#stage-1"><b>01</b><span data-i18n="jump1">사주노트</span></a>
+  <a class="jump-chip" href="#stage-2"><b>02</b><span data-i18n="jump2">3초 시안</span></a>
+  <a class="jump-chip" href="#stage-3"><b>03</b><span data-i18n="jump3">스토어</span></a>
+  <a class="jump-chip" href="#stage-4"><b>04</b><span data-i18n="jump4">B2B·포트폴리오</span></a>
+</nav>
+
+<div class="wrap layout">
+  <main class="main" id="main">
+
+    <section class="stage-card s1" id="stage-1" aria-labelledby="s1-title">
+      <div class="card-head">
+        <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l2.2 4.9 5.3.6-4 3.6 1.1 5.2L12 14.8 7.4 17.3l1.1-5.2-4-3.6 5.3-.6L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+        <span class="step-pill" data-i18n="s1Kicker">STEP 01 · 무료</span>
+      </div>
+      <h2 id="s1-title" data-i18n="s1Title">무료 사주노트 진단</h2>
+      <p class="desc" data-i18n="s1Desc">생년월일 하나로 60갑자 일진과 오행 기질을 살펴보는 무료 미니 리포트. 가입 없이 10초면 볼 수 있어요.</p>
+      <div class="facts">
+        <span class="fact" data-i18n="s1Meta1">10초</span>
+        <span class="fact" data-i18n="s1Meta2">가입 없음</span>
+        <span class="fact" data-i18n="s1Meta3">이 기기에만 저장</span>
+      </div>
+      <div class="cta-row">
+        <button type="button" class="btn-primary" data-link="https://ystg22-max.github.io/saju.html" data-i18n="s1Cta">무료로 내 일진 보기</button>
+      </div>
+      <p class="note disc" data-i18n="s1Note">전통 명리·오행 기반 자기성찰·엔터테인먼트 · 미래 예측·수익 보장·금융/투자/법률/세무/의료 조언 아님</p>
+    </section>
+
+    <section class="stage-card s2" id="stage-2" aria-labelledby="s2-title">
+      <div class="card-head">
+        <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M10 9.3l5 2.7-5 2.7V9.3Z" fill="currentColor"/></svg></span>
+        <span class="step-pill" data-i18n="s2Kicker">STEP 02 · 무료</span>
+      </div>
+      <h2 id="s2-title" data-i18n="s2Title">무료 3초 영상 시안 요청</h2>
+      <p class="desc" data-i18n="s2Desc">짧은 요청서를 채워 문장을 복사한 뒤 이메일로 보내 주세요. 내용을 확인한 뒤 회신드립니다.</p>
+      <div class="cta-row two">
+        <button type="button" class="btn-primary" id="btn-open-request" data-i18n="s2Cta1">빠른 요청서 작성</button>
+        <button type="button" class="btn-secondary" data-link="mailto:ystg22@gmail.com" data-i18n="s2Cta2">이메일로 보내기</button>
+      </div>
+      <p class="note" data-i18n="s2Note">요청서는 클립보드에 복사됩니다 · 자동 전송 없음</p>
+    </section>
+
+    <section class="stage-card s3" id="stage-3" aria-labelledby="s3-title">
+      <div class="card-head">
+        <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h14l-1.2 11H6.2L5 8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 016 0V8" stroke="currentColor" stroke-width="1.7"/></svg></span>
+        <span class="step-pill" data-i18n="s3Kicker">STEP 03 · 디지털 상품</span>
+      </div>
+      <h2 id="s3-title" data-i18n="s3Title">디지털 상품 &amp; 서비스</h2>
+      <p class="desc" data-i18n="s3Desc">BOOTH · Payhip · 크몽 · 숨고에서 상품 팩과 서비스를 바로 만나 보세요.</p>
+      <div class="store-grid">
+        <a class="store-btn" href="https://studiolim.booth.pm" target="_blank" rel="noopener noreferrer">
+          <span class="store-top"><span class="store-name">BOOTH</span></span>
+          <span class="store-sub" data-i18n="s3BoothSub">스튜디오 림 공식 숍 · JP · Global</span>
+        </a>
+        <button type="button" class="store-btn" data-link="https://payhip.com/studiolimai">
+          <span class="store-top"><span class="store-name">Payhip</span></span>
+          <span class="store-sub" data-i18n="s3PayhipSub">EN · ES · KR 디지털 팩</span>
+        </button>
+        <button type="button" class="store-btn" data-link="https://kmong.com/gig/978698">
+          <span class="store-top"><span class="store-name">크몽</span></span>
+          <span class="store-sub" data-i18n="s3KmongSub">KR 서비스 · 템플릿</span>
+        </button>
+        <button type="button" class="store-btn" data-link="https://soomgo.com/profile/users/19621598">
+          <span class="store-top"><span class="store-name">숨고</span></span>
+          <span class="store-sub" data-i18n="s3SoomgoSub">KR 외주 · 제작</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="stage-card s4" id="stage-4" aria-labelledby="s4-title">
+      <div class="card-head">
+        <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M9 7V5.5A1.5 1.5 0 0110.5 4h3A1.5 1.5 0 0115 5.5V7M3 12h18" stroke="currentColor" stroke-width="1.7"/></svg></span>
+        <span class="step-pill" data-i18n="s4Kicker">STEP 04 · B2B</span>
+      </div>
+      <h2 id="s4-title" data-i18n="s4Title">B2B 브랜드 문의 &amp; 포트폴리오 허브</h2>
+      <p class="desc" data-i18n="s4Desc">브랜드 영상, 숏폼 시리즈, 제품 영상을 제작합니다. 포트폴리오를 먼저 보고 짧은 의뢰를 보내 주세요.</p>
+      <div class="cta-row two">
+        <button type="button" class="btn-primary" data-link="https://ystg22-max.github.io/" data-i18n="s4Cta1">포트폴리오 허브 보기</button>
+        <button type="button" class="btn-secondary" data-link="mailto:ystg22@gmail.com" data-i18n="s4Cta2">B2B 문의 보내기</button>
+      </div>
+      <p class="note" data-i18n="s4Note">무료 30초 시안 · 견적 상담은 이메일로</p>
+    </section>
+
+    <section class="utm" id="utm" aria-labelledby="utm-title">
+      <h2 id="utm-title" data-i18n="utmTitle">UTM 캠페인 링크 만들기</h2>
+      <p class="utm-desc" data-i18n="utmDesc">채널별 클릭을 구분하는 주소를 이 브라우저에서 바로 만듭니다. 외부로 보내는 요청은 없습니다.</p>
+      <div class="utm-grid">
+        <div class="field span2">
+          <label for="utm-base" data-i18n="utmBaseLabel">대상 주소</label>
+          <select id="utm-base">
+              <option value="https://ystg22-max.github.io/bio.html">https://ystg22-max.github.io/bio.html</option>
+              <option value="https://studiolim.booth.pm">https://studiolim.booth.pm</option>
+              <option value="https://ystg22-max.github.io/">https://ystg22-max.github.io/</option>
+              <option value="https://ystg22-max.github.io/saju.html">https://ystg22-max.github.io/saju.html</option>
+              <option value="https://payhip.com/studiolimai">https://payhip.com/studiolimai</option>
+              <option value="https://kmong.com/gig/978698">https://kmong.com/gig/978698</option>
+              <option value="https://soomgo.com/profile/users/19621598">https://soomgo.com/profile/users/19621598</option>
+              <option value="https://kmong.com/gig/978698">https://kmong.com/gig/978698</option>
+              <option value="https://payhip.com/b/LOBlj">https://payhip.com/b/LOBlj</option>
+              <option value="https://studiolim.booth.pm">https://studiolim.booth.pm</option>
+              <option value="https://payhip.com/b/CphTc">https://payhip.com/b/CphTc</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="utm-source" data-i18n="utmSourceLabel">utm_source</label>
+          <select id="utm-source">
+              <option value="youtube">youtube</option>
+              <option value="x">x</option>
+              <option value="pinterest">pinterest</option>
+              <option value="email">email</option>
+              <option value="bio">bio</option>
+              <option value="direct">direct</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="utm-medium" data-i18n="utmMediumLabel">utm_medium</label>
+          <select id="utm-medium">
+              <option value="pinned_comment">pinned_comment</option>
+              <option value="video_description">video_description</option>
+              <option value="community">community</option>
+              <option value="short">short</option>
+              <option value="profile_bio">profile_bio</option>
+              <option value="email">email</option>
+              <option value="banner">banner</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="utm-campaign" data-i18n="utmCampaignLabel">utm_campaign</label>
+          <input id="utm-campaign" type="text" value="sera_bio_2027q1" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="field">
+          <label for="utm-content" data-i18n="utmContentLabel">utm_content</label>
+          <input id="utm-content" type="text" value="sera_pin_01" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="field">
+          <label for="utm-term" data-i18n="utmTermLabel">utm_term</label>
+          <select id="utm-term">
+              <option value="kr">kr</option>
+              <option value="en">en</option>
+              <option value="jp">jp</option>
+              <option value="es">es</option>
+          </select>
+        </div>
+        <div class="utm-out span2">
+          <span class="field-label" id="utm-out-label" data-i18n="utmOutputLabel">생성된 링크</span>
+          <code class="utm-code" id="utm-output" aria-labelledby="utm-out-label"></code>
+          <button type="button" class="utm-copy" id="utm-copy" data-i18n="utmCopy">링크 복사</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <aside class="aside">
+    <section class="channels" aria-labelledby="ch-title">
+      <h2 id="ch-title" data-i18n="channelsTitle">이 페이지를 거는 채널</h2>
+      <p class="ch-desc" data-i18n="channelsDesc">유튜브 5채널과 X·Pinterest 프로필 상단에 같은 주소를 겁니다.</p>
+      <ul class="ch-list">
+        <li class="ch-item"><span class="ch-num" aria-hidden="true">①</span><span class="ch-body"><span class="ch-name">스튜디오 림 <em data-role-key="studio_lim"></em></span><code class="ch-handle">@studio_lim</code></span></li>
+        <li class="ch-item"><span class="ch-num" aria-hidden="true">②</span><span class="ch-body"><span class="ch-name">Studio Lim JP <em data-role-key="studio_lim_jp"></em></span><code class="ch-handle">@studio_lim_jp</code></span></li>
+        <li class="ch-item"><span class="ch-num" aria-hidden="true">③</span><span class="ch-body"><span class="ch-name">The Con Archive <em data-role-key="theconarchive"></em></span><code class="ch-handle">@theconarchivehq</code></span></li>
+        <li class="ch-item"><span class="ch-num" aria-hidden="true">④</span><span class="ch-body"><span class="ch-name">만약에 실험실 <em data-role-key="whatif3d"></em></span><code class="ch-handle">@whatif3d_kr</code></span></li>
+        <li class="ch-item"><span class="ch-num" aria-hidden="true">⑤</span><span class="ch-body"><span class="ch-name">SERA <em data-role-key="sera"></em></span><code class="ch-handle">@sera_virtualidol</code></span></li>
+        <li class="ch-item"><span class="ch-num" aria-hidden="true">⑥</span><span class="ch-body"><span class="ch-name">X <em data-role-key="x"></em></span><code class="ch-handle">@lim_ai_studio</code></span></li>
+        <li class="ch-item"><span class="ch-num" aria-hidden="true">⑦</span><span class="ch-body"><span class="ch-name">Pinterest <em data-role-key="pinterest"></em></span><code class="ch-handle">@StudioLimAI</code></span></li>
+      </ul>
+    </section>
+  </aside>
+</div>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-disc"><b data-i18n="footSajuLabel">사주노트</b><span data-i18n="s1Note">전통 명리·오행 기반 자기성찰·엔터테인먼트 · 미래 예측·수익 보장·금융/투자/법률/세무/의료 조언 아님</span></p>
+    <p class="foot-disc"><b data-i18n="footEconLabel">거시미시 · 경제</b><span data-i18n="footEcon">거시미시 경제 콘텐츠는 교육·정보 제공 목적이며 특정 자산의 매수·매도 권유나 투자 자문이 아닙니다. 투자 판단과 그 결과에 대한 책임은 투자자 본인에게 있습니다.</span></p>
+    <p class="foot-brand">Studio Lim · Wonkyu Lim (임원규) · Yabeom</p>
+    <p class="foot-meta"><span data-i18n="footRights">© 2026–2027 Studio Lim · Wonkyu Lim (임원규) · Yabeom</span> · <span data-i18n="footLocal">이 페이지는 언어 설정만 이 브라우저에 저장합니다 · 외부 추적·쿠키 없음</span></p>
+  </div>
+</footer>
+
+<div class="modal" id="modal-request" hidden>
+  <div class="overlay" data-close="modal-request"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="req-title">
+    <div class="sheet-head">
+      <h2 id="req-title" data-i18n="reqTitle">무료 3초 영상 시안 요청서</h2>
+      <button type="button" class="xbtn" data-close="modal-request" aria-label="닫기" data-i18n-aria="closeAria">✕</button>
+    </div>
+    <p class="sheet-desc" data-i18n="reqDesc">아래 내용을 채우면 요청 문장이 만들어집니다. 복사해서 이메일(ystg22@gmail.com)에 붙여 보내 주세요. 이 페이지는 어디에도 자동 전송하지 않습니다.</p>
+    <div class="field">
+      <label for="req-name" data-i18n="reqNameLabel">이름 · 브랜드/채널명</label>
+      <input id="req-name" type="text" autocomplete="off" data-i18n-ph="reqNamePh" data-autofocus>
+    </div>
+    <div class="field">
+      <label for="req-type" data-i18n="reqTypeLabel">원하는 것</label>
+      <select id="req-type">
+              <option value="0" data-i18n-arr="reqTypeOpts" data-idx="0"></option>
+              <option value="1" data-i18n-arr="reqTypeOpts" data-idx="1"></option>
+              <option value="2" data-i18n-arr="reqTypeOpts" data-idx="2"></option>
+              <option value="3" data-i18n-arr="reqTypeOpts" data-idx="3"></option>
+              <option value="4" data-i18n-arr="reqTypeOpts" data-idx="4"></option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="req-lang" data-i18n="reqLangLabel">응답 언어</label>
+      <select id="req-lang">
+        <option value="kr">한국어 (KR)</option>
+        <option value="en">English (EN)</option>
+        <option value="jp">日本語 (JP)</option>
+        <option value="es">Español (ES)</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="req-email" data-i18n="reqEmailLabel">회신 이메일 (선택)</label>
+      <input id="req-email" type="email" inputmode="email" autocomplete="email" data-i18n-ph="reqEmailPh">
+    </div>
+    <div class="field">
+      <label for="req-msg" data-i18n="reqMsgLabel">한 줄 요청</label>
+      <textarea id="req-msg" rows="3" data-i18n-ph="reqMsgPh"></textarea>
+    </div>
+    <div class="field">
+      <span class="field-label" data-i18n="reqPreviewLabel">요청 문장 미리보기</span>
+      <pre id="req-preview" class="preview" tabindex="0"></pre>
+    </div>
+    <div class="sheet-actions">
+      <button type="button" id="req-copy" class="btn-primary" data-i18n="reqCopy">요청 문장 복사</button>
+      <button type="button" id="req-copy-email" class="btn-secondary" data-i18n="reqCopyEmail">이메일 주소 복사</button>
+      <button type="button" class="btn-ghost" data-close="modal-request" data-i18n="reqClose">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-token" hidden>
+  <div class="overlay" data-close="modal-token"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="token-title">
+    <div class="sheet-head">
+      <h2 id="token-title" data-i18n="tokenTitle">링크를 열 수 없습니다</h2>
+      <button type="button" class="xbtn" data-close="modal-token" aria-label="닫기" data-i18n-aria="closeAria">✕</button>
+    </div>
+    <p class="sheet-desc" data-i18n="tokenDesc">이 버튼의 주소를 확인하지 못했습니다. 이메일로 문의해 주세요.</p>
+    <code id="token-text" class="token-box"></code>
+    <div class="sheet-actions">
+      <button type="button" id="token-copy" class="btn-primary" data-i18n="tokenCopy">주소 복사</button>
+      <button type="button" class="btn-ghost" data-close="modal-token" data-i18n="tokenClose">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var DATA = {"kr":{"docTitle":"스튜디오 림 · 링크 모음 (Link in Bio)","metaDesc":"스튜디오 림의 모든 링크를 한곳에: 무료 사주노트 진단, 무료 3초 영상 시안 요청, BOOTH·Payhip·크몽·숨고 디지털 상품, B2B 브랜드 문의.","brandSub":"Wonkyu Lim (임원규) · Yabeom","heroEyebrow":"LINK IN BIO · KR · EN · JP · ES","heroTitle":"스튜디오 림의 링크를\n한곳에 모았습니다.","heroLead":"무료 사주노트 진단, 무료 3초 영상 시안 요청, 디지털 상품 & 서비스, B2B 브랜드 문의 — 4단계로 바로 이동하세요.","jumpLabel":"바로 가기","jump1":"사주노트","jump2":"3초 시안","jump3":"스토어","jump4":"B2B·포트폴리오","s1Kicker":"STEP 01 · 무료","s1Title":"무료 사주노트 진단","s1Desc":"생년월일 하나로 60갑자 일진과 오행 기질을 살펴보는 무료 미니 리포트. 가입 없이 10초면 볼 수 있어요.","s1Cta":"무료로 내 일진 보기","s1Meta1":"10초","s1Meta2":"가입 없음","s1Meta3":"이 기기에만 저장","s1Note":"전통 명리·오행 기반 자기성찰·엔터테인먼트 · 미래 예측·수익 보장·금융/투자/법률/세무/의료 조언 아님","s2Kicker":"STEP 02 · 무료","s2Title":"무료 3초 영상 시안 요청","s2Desc":"짧은 요청서를 채워 문장을 복사한 뒤 이메일로 보내 주세요. 내용을 확인한 뒤 회신드립니다.","s2Cta1":"빠른 요청서 작성","s2Cta2":"이메일로 보내기","s2Note":"요청서는 클립보드에 복사됩니다 · 자동 전송 없음","s3Kicker":"STEP 03 · 디지털 상품","s3Title":"디지털 상품 & 서비스","s3Desc":"BOOTH · Payhip · 크몽 · 숨고에서 상품 팩과 서비스를 바로 만나 보세요.","s3BoothSub":"스튜디오 림 공식 숍 · JP · Global","s3BoothBadge":"확정 URL","s3PayhipSub":"EN · ES · KR 디지털 팩","s3KmongSub":"KR 서비스 · 템플릿","s3SoomgoSub":"KR 외주 · 제작","s4Kicker":"STEP 04 · B2B","s4Title":"B2B 브랜드 문의 & 포트폴리오 허브","s4Desc":"브랜드 영상, 숏폼 시리즈, 제품 영상을 제작합니다. 포트폴리오를 먼저 보고 짧은 의뢰를 보내 주세요.","s4Cta1":"포트폴리오 허브 보기","s4Cta2":"B2B 문의 보내기","s4Note":"무료 30초 시안 · 견적 상담은 이메일로","utmTitle":"UTM 캠페인 링크 만들기","utmDesc":"채널별 클릭을 구분하는 주소를 이 브라우저에서 바로 만듭니다. 외부로 보내는 요청은 없습니다.","utmBaseLabel":"대상 주소","utmSourceLabel":"utm_source","utmMediumLabel":"utm_medium","utmCampaignLabel":"utm_campaign","utmContentLabel":"utm_content","utmTermLabel":"utm_term","utmOutputLabel":"생성된 링크","utmCopy":"링크 복사","channelsTitle":"이 페이지를 거는 채널","channelsDesc":"유튜브 5채널과 X·Pinterest 프로필 상단에 같은 주소를 겁니다.","roles":{"studio_lim":"숏폼·영상 제작","studio_lim_jp":"일본어 숏폼","theconarchive":"실화·미스터리","whatif3d":"3D 쇼츠","sera":"K-pop 아이돌","x":"소셜","pinterest":"소셜"},"tokenTitle":"링크를 열 수 없습니다","tokenDesc":"이 버튼의 주소를 확인하지 못했습니다. 이메일로 문의해 주세요.","tokenCopy":"주소 복사","tokenClose":"닫기","reqTitle":"무료 3초 영상 시안 요청서","reqDesc":"아래 내용을 채우면 요청 문장이 만들어집니다. 복사해서 이메일(ystg22@gmail.com)에 붙여 보내 주세요. 이 페이지는 어디에도 자동 전송하지 않습니다.","reqNameLabel":"이름 · 브랜드/채널명","reqNamePh":"예: 스튜디오 림 / @handle","reqTypeLabel":"원하는 것","reqTypeOpts":["무료 3초 영상 시안","숏폼·릴스 제작","B2B 브랜드·제품 영상","디지털 상품 문의","기타"],"reqLangLabel":"응답 언어","reqEmailLabel":"회신 이메일 (선택)","reqEmailPh":"회신받을 이메일 주소","reqMsgLabel":"한 줄 요청","reqMsgPh":"예: 신제품 15초 숏폼의 3초 시안 부탁드립니다","reqPreviewLabel":"요청 문장 미리보기","reqCopy":"요청 문장 복사","reqCopyEmail":"이메일 주소 복사","reqClose":"닫기","reqHeader":"Studio Lim · 무료 3초 영상 시안 요청","reqFieldName":"이름/채널","reqFieldType":"요청","reqFieldLang":"언어","reqFieldEmail":"회신 이메일","reqFieldMsg":"내용","reqFieldTo":"받는 곳","reqEmpty":"(미입력)","copied":"복사했습니다","copyFail":"복사가 막혔습니다. 미리보기 문장을 길게 눌러 직접 복사해 주세요.","footSajuLabel":"사주노트","footEconLabel":"거시미시 · 경제","footEcon":"거시미시 경제 콘텐츠는 교육·정보 제공 목적이며 특정 자산의 매수·매도 권유나 투자 자문이 아닙니다. 투자 판단과 그 결과에 대한 책임은 투자자 본인에게 있습니다.","footRights":"© 2026–2027 Studio Lim · Wonkyu Lim (임원규) · Yabeom","footLocal":"이 페이지는 언어 설정만 이 브라우저에 저장합니다 · 외부 추적·쿠키 없음","closeAria":"닫기"},"en":{"docTitle":"Studio Lim · Link in Bio (KR · EN · JP · ES)","metaDesc":"All Studio Lim links in one place: free Saju Note reading, a free 3-second video draft, digital products on BOOTH · Payhip · Kmong · Soomgo, and B2B brand inquiries.","brandSub":"Wonkyu Lim · Yabeom","heroEyebrow":"LINK IN BIO · KR · EN · JP · ES","heroTitle":"Every Studio Lim link,\nin one place.","heroLead":"Four steps: a free Saju Note reading, a free 3-second video draft, digital products & services, and B2B brand inquiries.","jumpLabel":"Jump to","jump1":"Saju Note","jump2":"3s draft","jump3":"Stores","jump4":"B2B · Portfolio","s1Kicker":"STEP 01 · FREE","s1Title":"Free Saju Note reading","s1Desc":"Enter your birth date to see your day pillar in the 60-step cycle and a five-element temperament in this free mini report. No sign-up, about 10 seconds.","s1Cta":"See my day pillar for free","s1Meta1":"10 seconds","s1Meta2":"No sign-up","s1Meta3":"Stays on this device","s1Note":"Traditional myeongri/five-element self-reflection & entertainment · Not prediction, earnings guarantee, or financial/investment/legal/tax/medical advice","s2Kicker":"STEP 02 · FREE","s2Title":"Free 3-second video draft","s2Desc":"Fill in the short request, copy the message and send it by email. We reply after reviewing it.","s2Cta1":"Fill the quick request","s2Cta2":"Send by email","s2Note":"The request is copied to your clipboard · nothing is sent automatically","s3Kicker":"STEP 03 · DIGITAL","s3Title":"Digital products & services","s3Desc":"Find product packs and services directly on BOOTH, Payhip, Kmong and Soomgo.","s3BoothSub":"Studio Lim official shop · JP · Global","s3BoothBadge":"Confirmed URL","s3PayhipSub":"EN · ES · KR digital packs","s3KmongSub":"KR services · templates","s3SoomgoSub":"KR freelance · production","s4Kicker":"STEP 04 · B2B","s4Title":"B2B brand inquiries & portfolio hub","s4Desc":"Brand films, short-form series and product videos. Look through the portfolio first, then send a short brief.","s4Cta1":"Open the portfolio hub","s4Cta2":"Send a B2B inquiry","s4Note":"Free 30-second draft · quotes by email","utmTitle":"Build a UTM campaign link","utmDesc":"Create a link that separates clicks by channel right in this browser. No request is sent anywhere.","utmBaseLabel":"Destination URL","utmSourceLabel":"utm_source","utmMediumLabel":"utm_medium","utmCampaignLabel":"utm_campaign","utmContentLabel":"utm_content","utmTermLabel":"utm_term","utmOutputLabel":"Generated link","utmCopy":"Copy link","channelsTitle":"Channels that link here","channelsDesc":"The same address goes at the top of five YouTube channels and the X and Pinterest profiles.","roles":{"studio_lim":"Short-form video","studio_lim_jp":"Japanese short-form","theconarchive":"True stories · mystery","whatif3d":"3D shorts","sera":"K-pop idol","x":"Social","pinterest":"Social"},"tokenTitle":"This link cannot be opened","tokenDesc":"The address for this button could not be confirmed. Please reach us by email.","tokenCopy":"Copy address","tokenClose":"Close","reqTitle":"Free 3-second video draft — request form","reqDesc":"Fill in the fields below and the request message is built for you. Copy it and paste it into an email to ystg22@gmail.com. This page never sends anything automatically.","reqNameLabel":"Name · brand / channel","reqNamePh":"e.g. Studio Lim / @handle","reqTypeLabel":"What you need","reqTypeOpts":["Free 3-second video draft","Shorts & Reels production","B2B brand & product film","Digital product question","Other"],"reqLangLabel":"Reply language","reqEmailLabel":"Reply email (optional)","reqEmailPh":"Your email address","reqMsgLabel":"One-line request","reqMsgPh":"e.g. A 3-second draft for a 15-second product short","reqPreviewLabel":"Request message preview","reqCopy":"Copy request","reqCopyEmail":"Copy email address","reqClose":"Close","reqHeader":"Studio Lim · Free 3-second video draft request","reqFieldName":"Name/channel","reqFieldType":"Request","reqFieldLang":"Language","reqFieldEmail":"Reply email","reqFieldMsg":"Details","reqFieldTo":"To","reqEmpty":"(not entered)","copied":"Copied","copyFail":"Copy was blocked. Long-press the preview text to copy it manually.","footSajuLabel":"SAJU NOTE","footEconLabel":"MACRO · MICRO ECONOMY","footEcon":"Macro/Micro economy content is for education and information only. It is not a recommendation to buy or sell any asset or investment advice. Investment decisions and their consequences are your own.","footRights":"© 2026–2027 Studio Lim · Wonkyu Lim · Yabeom","footLocal":"This page stores only your language setting in this browser · no external tracking or cookies","closeAria":"Close"},"jp":{"docTitle":"スタジオ リム · リンク集（Link in Bio）","metaDesc":"スタジオ リムのリンクを一か所に：無料四柱ノート診断、無料3秒動画ラフ、BOOTH・Payhip・Kmong・Soomgoのデジタル商品、B2Bブランドのご相談。","brandSub":"Wonkyu Lim（임원규） · Yabeom","heroEyebrow":"LINK IN BIO · KR · EN · JP · ES","heroTitle":"スタジオ リムのリンクを\nひとつに。","heroLead":"無料四柱ノート診断、無料3秒動画ラフ、デジタル商品・サービス、B2Bブランド相談の4ステップ。","jumpLabel":"すぐ見る","jump1":"四柱ノート","jump2":"3秒ラフ","jump3":"ストア","jump4":"B2B・ポートフォリオ","s1Kicker":"STEP 01 · 無料","s1Title":"無料四柱ノート診断","s1Desc":"生年月日を入れるだけで、60干支の日辰と五行の気質がわかる無料ミニリポート。登録なし、10秒ほどで見られます。","s1Cta":"無料で自分の日辰を見る","s1Meta1":"10秒","s1Meta2":"登録なし","s1Meta3":"この端末にだけ保存","s1Note":"伝統的な明理・五行に基づく自己省察・エンターテインメント · 将来予測・収益保証・金融/投資/法律/税務/医療の助言ではありません","s2Kicker":"STEP 02 · 無料","s2Title":"無料3秒動画ラフのご依頼","s2Desc":"短い依頼メモを入力してコピーし、メールで送るだけ。内容を確認のうえ返信します。","s2Cta1":"依頼メモを作成","s2Cta2":"メールで送る","s2Note":"依頼文はクリップボードにコピーされます · 自動送信はありません","s3Kicker":"STEP 03 · デジタル商品","s3Title":"デジタル商品・サービス","s3Desc":"BOOTH・Payhip・Kmong・Soomgoで、パックとサービスを直接選べます。","s3BoothSub":"スタジオ リム公式ショップ · JP · Global","s3BoothBadge":"確定URL","s3PayhipSub":"EN・ES・KR デジタルパック","s3KmongSub":"KR サービス・テンプレート","s3SoomgoSub":"KR 制作・外注","s4Kicker":"STEP 04 · B2B","s4Title":"B2Bブランド相談・ポートフォリオ","s4Desc":"ブランド映像、ショート動画シリーズ、製品映像を制作します。まずポートフォリオを見て、短い依頼を送ってください。","s4Cta1":"ポートフォリオを見る","s4Cta2":"B2Bの相談を送る","s4Note":"無料30秒ラフ · 見積もりはメールで","utmTitle":"UTMキャンペーンリンクを作る","utmDesc":"チャネル別のクリックを分けるリンクを、このブラウザですぐ作れます。外部への送信はありません。","utmBaseLabel":"対象URL","utmSourceLabel":"utm_source","utmMediumLabel":"utm_medium","utmCampaignLabel":"utm_campaign","utmContentLabel":"utm_content","utmTermLabel":"utm_term","utmOutputLabel":"生成されたリンク","utmCopy":"リンクをコピー","channelsTitle":"このページを載せるチャネル","channelsDesc":"YouTube 5チャンネルとX・Pinterestのプロフィール上部に同じ住所を載せます。","roles":{"studio_lim":"ショート動画制作","studio_lim_jp":"日本語ショート","theconarchive":"実話・ミステリー","whatif3d":"3Dショート","sera":"K-popアイドル","x":"ソーシャル","pinterest":"ソーシャル"},"tokenTitle":"リンクを開けませんでした","tokenDesc":"このボタンのアドレスを確認できませんでした。メールでお問い合わせください。","tokenCopy":"アドレスをコピー","tokenClose":"閉じる","reqTitle":"無料3秒動画ラフ依頼メモ","reqDesc":"下の欄を埋めると依頼文ができます。コピーして ystg22@gmail.com 宛のメールに貼り付けて送ってください。このページは自動送信しません。","reqNameLabel":"名前・ブランド/チャンネル名","reqNamePh":"例：スタジオ リム / @handle","reqTypeLabel":"ご依頼の種類","reqTypeOpts":["無料3秒動画ラフ","ショート動画・リール制作","B2Bブランド・製品映像","デジタル商品の質問","その他"],"reqLangLabel":"返信の言語","reqEmailLabel":"返信用メール（任意）","reqEmailPh":"返信先メールアドレス","reqMsgLabel":"一行のご依頼","reqMsgPh":"例：新商品15秒ショートの3秒ラフをお願いします","reqPreviewLabel":"依頼文プレビュー","reqCopy":"依頼文をコピー","reqCopyEmail":"メールアドレスをコピー","reqClose":"閉じる","reqHeader":"Studio Lim · 無料3秒動画ラフ依頼","reqFieldName":"名前/チャンネル","reqFieldType":"ご依頼","reqFieldLang":"言語","reqFieldEmail":"返信先メール","reqFieldMsg":"内容","reqFieldTo":"宛先","reqEmpty":"（未入力）","copied":"コピーしました","copyFail":"コピーできませんでした。プレビュー文を長押しして手動でコピーしてください。","footSajuLabel":"四柱ノート","footEconLabel":"거시미시 · 経済","footEcon":"「거시미시」の経済コンテンツは教育・情報提供を目的としており、特定資産の売買推奨や投資助言ではありません。投資の判断とその結果の責任は投資者ご自身にあります。","footRights":"© 2026–2027 Studio Lim · Wonkyu Lim · Yabeom","footLocal":"このページは言語設定だけをこのブラウザに保存します · 外部トラッキング・Cookieなし","closeAria":"閉じる"},"es":{"docTitle":"Studio Lim · Todos los enlaces (Link in Bio)","metaDesc":"Todos los enlaces de Studio Lim en un solo lugar: diagnóstico gratuito de Saju Note, borrador de video de 3 segundos, productos digitales en BOOTH · Payhip · Kmong · Soomgo y consultas B2B.","brandSub":"Wonkyu Lim · Yabeom","heroEyebrow":"LINK IN BIO · KR · EN · JP · ES","heroTitle":"Todos los enlaces de Studio Lim,\nen un solo lugar.","heroLead":"Cuatro pasos: diagnóstico gratuito de Saju Note, borrador de video de 3 segundos, productos y servicios digitales, y consultas B2B de marca.","jumpLabel":"Ir a","jump1":"Saju Note","jump2":"Borrador 3 s","jump3":"Tiendas","jump4":"B2B · Portafolio","s1Kicker":"STEP 01 · GRATIS","s1Title":"Diagnóstico gratuito de Saju Note","s1Desc":"Escribe tu fecha de nacimiento y mira tu pilar diario en el ciclo de 60 y tu temperamento de cinco elementos en este mini informe gratuito. Sin registro, unos 10 segundos.","s1Cta":"Ver mi pilar diario gratis","s1Meta1":"10 segundos","s1Meta2":"Sin registro","s1Meta3":"Se queda en tu dispositivo","s1Note":"Autorreflexión y entretenimiento basados en myeongri y los cinco elementos · No es predicción, garantía de ingresos ni asesoramiento financiero, de inversión, legal, fiscal o médico","s2Kicker":"STEP 02 · GRATIS","s2Title":"Borrador de video gratuito de 3 segundos","s2Desc":"Rellena una solicitud breve, copia el mensaje y envíalo por correo. Te respondemos después de revisarlo.","s2Cta1":"Hacer la solicitud rápida","s2Cta2":"Enviar por correo","s2Note":"La solicitud se copia a tu portapapeles · no se envía nada automáticamente","s3Kicker":"STEP 03 · DIGITAL","s3Title":"Productos y servicios digitales","s3Desc":"Encuentra packs y servicios directamente en BOOTH, Payhip, Kmong y Soomgo.","s3BoothSub":"Tienda oficial de Studio Lim · JP · Global","s3BoothBadge":"URL confirmada","s3PayhipSub":"Packs digitales EN · ES · KR","s3KmongSub":"Servicios y plantillas KR","s3SoomgoSub":"Producción freelance KR","s4Kicker":"STEP 04 · B2B","s4Title":"Consultas B2B de marca y hub de portafolio","s4Desc":"Videos de marca, series cortas y videos de producto. Mira primero el portafolio y envía un brief corto.","s4Cta1":"Ver el hub de portafolio","s4Cta2":"Enviar consulta B2B","s4Note":"Borrador gratuito de 30 segundos · presupuesto por correo","utmTitle":"Crear un enlace de campaña con UTM","utmDesc":"Crea aquí mismo un enlace que separa los clics por canal. No se envía ninguna solicitud a ningún sitio.","utmBaseLabel":"URL de destino","utmSourceLabel":"utm_source","utmMediumLabel":"utm_medium","utmCampaignLabel":"utm_campaign","utmContentLabel":"utm_content","utmTermLabel":"utm_term","utmOutputLabel":"Enlace generado","utmCopy":"Copiar enlace","channelsTitle":"Canales que enlazan aquí","channelsDesc":"La misma dirección va en la parte superior de cinco canales de YouTube y de los perfiles de X y Pinterest.","roles":{"studio_lim":"Video corto","studio_lim_jp":"Shorts en japonés","theconarchive":"Historias reales · misterio","whatif3d":"Shorts 3D","sera":"Ídolo K-pop","x":"Social","pinterest":"Social"},"tokenTitle":"No se puede abrir este enlace","tokenDesc":"No se pudo confirmar la dirección de este botón. Escríbenos por correo.","tokenCopy":"Copiar dirección","tokenClose":"Cerrar","reqTitle":"Solicitud de borrador de video gratuito de 3 segundos","reqDesc":"Rellena los campos y abajo se crea el mensaje. Cópialo y pégalo en un correo a ystg22@gmail.com. Esta página nunca envía nada automáticamente.","reqNameLabel":"Nombre · marca / canal","reqNamePh":"ej.: Studio Lim / @handle","reqTypeLabel":"Qué necesitas","reqTypeOpts":["Borrador gratuito de 3 segundos","Producción de shorts y reels","Video de marca y producto B2B","Consulta de producto digital","Otro"],"reqLangLabel":"Idioma de respuesta","reqEmailLabel":"Correo de respuesta (opcional)","reqEmailPh":"Tu correo electrónico","reqMsgLabel":"Solicitud en una línea","reqMsgPh":"ej.: Borrador de 3 segundos para un short de producto de 15 s","reqPreviewLabel":"Vista previa del mensaje","reqCopy":"Copiar solicitud","reqCopyEmail":"Copiar correo","reqClose":"Cerrar","reqHeader":"Studio Lim · Solicitud de borrador de video gratuito de 3 segundos","reqFieldName":"Nombre/canal","reqFieldType":"Solicitud","reqFieldLang":"Idioma","reqFieldEmail":"Correo de respuesta","reqFieldMsg":"Detalle","reqFieldTo":"Para","reqEmpty":"(sin completar)","copied":"Copiado","copyFail":"No se pudo copiar. Mantén pulsada la vista previa para copiarla a mano.","footSajuLabel":"SAJU NOTE","footEconLabel":"거시미시 · ECONOMÍA","footEcon":"El contenido económico de 거시미시 es solo educativo e informativo. No es una recomendación para comprar o vender activos ni asesoramiento de inversión. Las decisiones de inversión y sus consecuencias son tuyas.","footRights":"© 2026–2027 Studio Lim · Wonkyu Lim · Yabeom","footLocal":"Esta página solo guarda tu idioma en este navegador · sin seguimiento externo ni cookies","closeAria":"Cerrar"}};
+  var LANGS = ["kr", "en", "jp", "es"];
+  var HTML_LANG = { kr: "ko", en: "en", jp: "ja", es: "es" };
+  var STORE_KEY = "studio_lim_bio_lang_v1";
+  var current = "en";
+  var currentToken = "";
+
+  function $(id){ return document.getElementById(id); }
+  function val(id){ var el = $(id); return el ? el.value : ""; }
+
+  function detect(){
+    try {
+      var saved = localStorage.getItem(STORE_KEY);
+      if (saved && LANGS.indexOf(saved) >= 0) return saved;
+    } catch (e) {}
+    var nav = "";
+    try { nav = (navigator.language || document.documentElement.lang || "en").toLowerCase(); } catch (e) {}
+    if (nav.indexOf("ko") === 0) return "kr";
+    if (nav.indexOf("ja") === 0) return "jp";
+    if (nav.indexOf("es") === 0) return "es";
+    return "en";
+  }
+
+  function apply(lang, save){
+    if (LANGS.indexOf(lang) < 0) lang = "en";
+    current = lang;
+    var t = DATA[lang];
+    document.documentElement.lang = HTML_LANG[lang];
+    document.documentElement.setAttribute("data-lang", lang);
+    document.title = t.docTitle;
+    var md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute("content", t.metaDesc);
+
+    var i, el, k;
+    var i18n = document.querySelectorAll("[data-i18n]");
+    for (i = 0; i < i18n.length; i++) {
+      el = i18n[i]; k = el.getAttribute("data-i18n");
+      if (typeof t[k] === "string") el.textContent = t[k];
+    }
+    var arias = document.querySelectorAll("[data-i18n-aria]");
+    for (i = 0; i < arias.length; i++) {
+      el = arias[i]; k = el.getAttribute("data-i18n-aria");
+      if (typeof t[k] === "string") el.setAttribute("aria-label", t[k]);
+    }
+    var phs = document.querySelectorAll("[data-i18n-ph]");
+    for (i = 0; i < phs.length; i++) {
+      el = phs[i]; k = el.getAttribute("data-i18n-ph");
+      if (typeof t[k] === "string") el.setAttribute("placeholder", t[k]);
+    }
+    var arrs = document.querySelectorAll("[data-i18n-arr]");
+    for (i = 0; i < arrs.length; i++) {
+      el = arrs[i]; k = el.getAttribute("data-i18n-arr");
+      var idx = parseInt(el.getAttribute("data-idx") || "0", 10);
+      if (Array.isArray(t[k]) && typeof t[k][idx] === "string") el.textContent = t[k][idx];
+    }
+    var roles = document.querySelectorAll("[data-role-key]");
+    for (i = 0; i < roles.length; i++) {
+      el = roles[i]; k = el.getAttribute("data-role-key");
+      if (t.roles && typeof t.roles[k] === "string") el.textContent = t.roles[k];
+    }
+    for (i = 0; i < LANGS.length; i++) {
+      var b = $("lang-" + LANGS[i]);
+      if (b) b.setAttribute("aria-pressed", LANGS[i] === lang ? "true" : "false");
+    }
+    if (save) { try { localStorage.setItem(STORE_KEY, lang); } catch (e) {} }
+    buildReqPreview();
+    buildUtm();
+  }
+
+  /* ---------- toast ---------- */
+  var toastTimer = null;
+  function showToast(msg){
+    var el = $("toast");
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove("show"); }, 2400);
+  }
+
+  /* ---------- clipboard (offline) ---------- */
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(DATA[current].copied);
+      }).catch(function(){
+        var ok = fallbackCopy(text);
+        showToast(ok ? DATA[current].copied : DATA[current].copyFail);
+      });
+    } else {
+      var ok = fallbackCopy(text);
+      showToast(ok ? DATA[current].copied : DATA[current].copyFail);
+    }
+  }
+
+  /* ---------- modals ---------- */
+  var lastFocus = null;
+  function openModal(id){
+    var m = $(id);
+    if (!m) return;
+    lastFocus = document.activeElement;
+    m.hidden = false;
+    var f = m.querySelector("[data-autofocus]");
+    if (!f) f = m.querySelector("button, input, select, textarea");
+    if (f) { try { f.focus(); } catch (e) {} }
+  }
+  function closeModal(id){
+    var m = $(id);
+    if (!m) return;
+    m.hidden = true;
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+  }
+  function closeAllModals(){
+    closeModal("modal-request");
+    closeModal("modal-token");
+  }
+
+  /* ---------- token modal ---------- */
+  function showToken(token){
+    currentToken = token || "";
+    var el = $("token-text");
+    if (el) el.textContent = currentToken;
+    openModal("modal-token");
+  }
+
+  /* ---------- request form ---------- */
+  function buildReqPreview(){
+    var t = DATA[current];
+    var typeSel = $("req-type");
+    var langSel = $("req-lang");
+    var typeText = (typeSel && typeSel.options[typeSel.selectedIndex]) ? typeSel.options[typeSel.selectedIndex].text : "";
+    var langText = (langSel && langSel.options[langSel.selectedIndex]) ? langSel.options[langSel.selectedIndex].text : "";
+    var name = val("req-name").trim() || t.reqEmpty;
+    var email = val("req-email").trim() || t.reqEmpty;
+    var msg = val("req-msg").trim() || t.reqEmpty;
+    var lines = [
+      t.reqHeader,
+      t.reqFieldName + ": " + name,
+      t.reqFieldType + ": " + typeText,
+      t.reqFieldLang + ": " + langText,
+      t.reqFieldEmail + ": " + email,
+      t.reqFieldMsg + ": " + msg,
+      t.reqFieldTo + ": ystg22@gmail.com"
+    ];
+    var pre = $("req-preview");
+    if (pre) pre.textContent = lines.join("\n");
+  }
+
+  /* ---------- UTM builder ---------- */
+  function buildUtm(){
+    var base = val("utm-base");
+    var src = val("utm-source");
+    var med = val("utm-medium");
+    var camp = val("utm-campaign").trim();
+    var cont = val("utm-content").trim();
+    var term = val("utm-term");
+    var parts = [];
+    if (src) parts.push("utm_source=" + encodeURIComponent(src));
+    if (med) parts.push("utm_medium=" + encodeURIComponent(med));
+    if (camp) parts.push("utm_campaign=" + encodeURIComponent(camp));
+    if (cont) parts.push("utm_content=" + encodeURIComponent(cont));
+    if (term) parts.push("utm_term=" + encodeURIComponent(term));
+    var url = base;
+    if (parts.length) url += (base.indexOf("?") >= 0 ? "&" : "?") + parts.join("&");
+    var out = $("utm-output");
+    if (out) out.textContent = url;
+    return url;
+  }
+
+  /* ---------- events ---------- */
+  document.addEventListener("click", function(ev){
+    var t = ev.target;
+    var langBtn = t.closest ? t.closest("[data-lang-btn]") : null;
+    if (langBtn) { apply(langBtn.getAttribute("data-lang-btn"), true); return; }
+
+    var closeEl = t.closest ? t.closest("[data-close]") : null;
+    if (closeEl) { closeModal(closeEl.getAttribute("data-close")); return; }
+
+    if (t.closest && t.closest("#btn-open-request")) { openModal("modal-request"); return; }
+
+    var linkEl = t.closest ? t.closest("[data-link]") : null;
+    if (linkEl) {
+      ev.preventDefault();
+      var link = linkEl.getAttribute("data-link") || "";
+      var m = link.match(/\[[A-Z0-9_]+\]/);
+      if (m) { showToken(m[0]); return; }
+      if (link.indexOf("mailto:") === 0) { window.location.href = link; return; }
+      if (/^https?:\/\//.test(link)) { window.open(link, "_blank", "noopener"); return; }
+      window.location.href = link;
+      return;
+    }
+    if (t.closest && t.closest("#utm-copy")) { copyText(buildUtm()); return; }
+    if (t.closest && t.closest("#req-copy")) { copyText($("req-preview").textContent); return; }
+    if (t.closest && t.closest("#req-copy-email")) { copyText("ystg22@gmail.com"); return; }
+    if (t.closest && t.closest("#token-copy")) { copyText(currentToken); return; }
+  });
+
+  document.addEventListener("keydown", function(ev){
+    if (ev.key === "Escape") { closeAllModals(); }
+  });
+
+  var formIds = ["req-name", "req-type", "req-lang", "req-email", "req-msg"];
+  for (var fi = 0; fi < formIds.length; fi++) {
+    var fe = $(formIds[fi]);
+    if (fe) {
+      fe.addEventListener("input", buildReqPreview);
+      fe.addEventListener("change", buildReqPreview);
+    }
+  }
+  var utmIds = ["utm-base", "utm-source", "utm-medium", "utm-campaign", "utm-content", "utm-term"];
+  for (var ui = 0; ui < utmIds.length; ui++) {
+    var ue = $(utmIds[ui]);
+    if (ue) {
+      ue.addEventListener("input", buildUtm);
+      ue.addEventListener("change", buildUtm);
+    }
+  }
+
+  apply(detect(), false);
+})();
+</script>
+</body>
+</html>

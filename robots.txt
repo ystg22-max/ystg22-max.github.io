@@ -1,0 +1,5 @@
+# robots.txt — 스튜디오 림 정적 HTML 5부작 배포용 (deploy_5pack_builder.py 자동 생성)
+# 공개 4종(index.html · bio.html · brief.html · calc.html)은 검색 색인을 허용합니다.
+# kpi.html 은 기본 빌드의 dist/ 에서 제외됩니다.
+User-agent: *
+Allow: /

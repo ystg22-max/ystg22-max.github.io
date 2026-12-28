@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Studio Lim portfolio hub — shorts, brand films, Yabeom character IP and digital products in KR, EN, JP and ES.">
+<title id="pgTitle">스튜디오 림 · 4개국어 포트폴리오 허브</title>
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --bg:#f4f1ea; --surface:#ffffff; --surface2:#faf8f3;
+  --ink:#13202e; --ink-2:#314356; --muted:#5b6b7c;
+  --line:rgba(19,32,46,.12); --line-strong:rgba(19,32,46,.22);
+  --teal:#0b6e69; --teal-dark:#084f4b; --teal-soft:#e3f1ef;
+  --terra:#b4532a; --gold:#a67c2e;
+  --navy:#0e1c2c; --hero-text:#f5f1e8; --hero-muted:#b8c7d8; --mint:#86dcd2;
+  --shadow:0 12px 32px rgba(15,28,44,.08); --shadow-lg:0 24px 60px rgba(9,18,30,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP","Liberation Sans","Helvetica Neue",Arial,system-ui,sans-serif;line-height:1.62;font-size:16px}
+body.lock{overflow:hidden}
+h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+button,a{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(244,241,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;min-height:64px;padding:8px 0}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0}
+.brand-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--teal),#123c58);display:grid;place-items:center;flex:0 0 auto}
+.brand-mark svg{width:24px;height:24px;display:block}
+.brand-txt{display:flex;flex-direction:column;line-height:1.12}
+.brand-txt strong{font-size:.98rem;font-weight:900;letter-spacing:.06em;white-space:nowrap}
+.brand-txt small{font-size:.62rem;font-weight:800;letter-spacing:.2em;color:var(--teal)}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.9rem;color:var(--ink-2);white-space:nowrap}
+.nav a:hover{background:rgba(11,110,105,.08);color:var(--teal-dark)}
+.langs{display:flex;gap:4px}
+.lang-btn{min-width:48px;min-height:44px;padding:0 10px;border-radius:11px;border:1px solid var(--line-strong);background:var(--surface);font-weight:800;font-size:.8rem;letter-spacing:.04em;color:var(--ink-2);transition:background .15s,border-color .15s,color .15s}
+.lang-btn:hover{border-color:var(--teal);color:var(--teal-dark)}
+.lang-btn[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.hero{padding:22px 0 8px}
+.hero-card{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(150deg,#0d1b2c 0%,#12293e 55%,#0f3b3a 100%);color:var(--hero-text);padding:44px 44px 34px;box-shadow:var(--shadow-lg)}
+.hero-deco{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-inner{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.7rem;font-weight:900;letter-spacing:.18em;color:var(--mint);text-transform:uppercase;margin-bottom:14px}
+.eyebrow::before{content:"";width:24px;height:2px;background:currentColor;border-radius:2px;flex:0 0 auto}
+.eyebrow.dark{color:var(--teal)}
+.hero h1{font-size:clamp(1.95rem,4.5vw,3.25rem);line-height:1.16;letter-spacing:-.02em;font-weight:900;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;margin-bottom:14px}
+.hero-sub{max-width:62ch;color:var(--hero-muted);font-size:clamp(.95rem,1.4vw,1.06rem);margin-bottom:18px;word-break:keep-all;overflow-wrap:anywhere}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.badges li{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:700;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#eef4fa}
+.badges li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint);flex:0 0 auto}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:13px;border:1px solid transparent;font-weight:800;font-size:.94rem;text-decoration:none;text-align:center;line-height:1.25;transition:transform .12s ease,background .15s,border-color .15s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--mint);color:#062520;border-color:var(--mint)}
+.btn-primary:hover{background:#a2ebe3}
+.btn-ghost{background:transparent;color:var(--hero-text);border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-teal{background:var(--teal);color:#fff;border-color:var(--teal)}
+.btn-teal:hover{background:var(--teal-dark)}
+.btn-outline{background:var(--surface);color:var(--teal-dark);border-color:var(--line-strong)}
+.btn-outline:hover{background:var(--teal-soft)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.stat{display:flex;flex-direction:column;gap:2px;min-width:0}
+.stat-num{font-size:clamp(1.3rem,2.4vw,1.9rem);font-weight:900;letter-spacing:-.02em;color:#fff;line-height:1.2}
+.stat-label{font-size:.76rem;color:var(--hero-muted);font-weight:600;overflow-wrap:anywhere}
+.section{padding:56px 0 8px}
+.sec-head{max-width:760px;margin-bottom:26px}
+.sec-head h2,.contact-copy h2{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:900;letter-spacing:-.02em;line-height:1.22;word-break:keep-all;overflow-wrap:anywhere}
+.sec-desc{color:var(--muted);margin-top:10px;font-size:.98rem;word-break:keep-all;overflow-wrap:anywhere}
+.work-group{margin-bottom:34px}
+.group-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.group-no{display:inline-grid;place-items:center;min-width:34px;height:34px;padding:0 8px;border-radius:10px;background:var(--teal-soft);color:var(--teal-dark);font-weight:900;font-size:.78rem;flex:0 0 auto}
+.group-title{font-size:1.15rem;font-weight:900;letter-spacing:-.01em;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(258px,100%),1fr));gap:14px}
+.card{display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 18px 14px;box-shadow:0 6px 20px rgba(15,28,44,.05);cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,border-color .14s ease;min-width:0}
+.card:hover{transform:translateY(-2px);border-color:rgba(11,110,105,.4);box-shadow:var(--shadow)}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pill{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--teal-soft);color:var(--teal-dark);font-size:.7rem;font-weight:800;letter-spacing:.02em;min-width:0}
+.ic-copy{width:44px;height:44px;flex:0 0 auto;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-2);padding:0}
+.ic-copy:hover{border-color:var(--teal);color:var(--teal-dark)}
+.ic-copy svg{width:18px;height:18px;display:block}
+.card-title{font-size:1.02rem;font-weight:800;line-height:1.35;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
+.card-sub{font-size:.82rem;color:var(--teal-dark);font-weight:700;line-height:1.45;overflow-wrap:anywhere}
+.card-desc{font-size:.86rem;color:var(--muted);line-height:1.55;overflow-wrap:anywhere}
+.card-foot{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);display:flex;align-items:center;gap:8px;justify-content:space-between}
+.tok{display:block;min-width:0;flex:1 1 auto;font-size:.72rem;color:var(--ink-2);background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:5px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.more{min-height:44px;min-width:44px;padding:0 12px;border-radius:11px;border:1px solid var(--line-strong);background:var(--surface);font-weight:800;font-size:.8rem;color:var(--teal-dark);white-space:nowrap;flex:0 0 auto}
+.more:hover{background:var(--teal-soft)}
+.process-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;align-items:start}
+.steps{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:12px;row-gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.step-no{grid-row:1 / span 2;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--teal);color:#fff;font-weight:900;font-size:.85rem}
+.step-title{font-weight:800;font-size:1rem;line-height:1.35;overflow-wrap:anywhere}
+.step-desc{font-size:.87rem;color:var(--muted);line-height:1.5;overflow-wrap:anywhere}
+.draft-box{background:linear-gradient(160deg,#0f1d2e,#12333a);color:var(--hero-text);border-radius:20px;padding:24px 24px 22px}
+.draft-title{font-size:1.2rem;font-weight:900;margin-bottom:8px;line-height:1.35}
+.draft-body{color:var(--hero-muted);font-size:.9rem;margin-bottom:14px;overflow-wrap:anywhere}
+.draft-cols{display:grid;gap:10px}
+.draft-col{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;min-width:0}
+.draft-tag{display:inline-block;font-size:.7rem;font-weight:900;letter-spacing:.08em;padding:3px 9px;border-radius:999px;margin-bottom:6px}
+.inc-tag{background:rgba(134,220,210,.2);color:var(--mint)}
+.exc-tag{background:rgba(255,170,130,.18);color:#ffc4a3}
+.draft-col li{position:relative;padding-left:14px;font-size:.86rem;line-height:1.5;color:#e8eef5;overflow-wrap:anywhere}
+.draft-col li+li{margin-top:3px}
+.draft-col li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.7}
+.faq-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0}
+.faq-item summary{display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 16px;cursor:pointer;list-style:none;font-weight:800;font-size:.95rem;line-height:1.4}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";margin-left:auto;flex:0 0 auto;font-size:1.1rem;font-weight:800;color:var(--teal)}
+.faq-item[open] summary::after{content:"−"}
+.faq-no{flex:0 0 auto;font-size:.72rem;font-weight:900;color:var(--teal-dark);background:var(--teal-soft);border-radius:7px;padding:2px 7px}
+.faq-q{min-width:0;overflow-wrap:anywhere}
+.faq-a{padding:0 16px 16px;color:var(--muted);font-size:.88rem;line-height:1.6;overflow-wrap:anywhere}
+.contact-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:var(--shadow)}
+.contact-copy .btn{margin-top:18px}
+.contact-rows{display:grid;gap:10px;align-content:start}
+.c-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}
+.c-label{font-size:.74rem;font-weight:800;color:var(--muted);letter-spacing:.04em;flex:0 0 100%}
+.c-row code{font-size:.84rem;font-weight:700;color:var(--ink);min-width:0;flex:1 1 140px;overflow-wrap:anywhere}
+.c-link{display:inline-flex;align-items:center;min-height:44px;font-size:.84rem;font-weight:700;color:var(--teal-dark);flex:1 1 140px;min-width:0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
+.c-row .btn{flex:0 0 auto;min-height:44px;padding:0 14px;border-radius:11px;font-size:.82rem}
+.disclaimer{margin-top:14px;font-size:.78rem;color:var(--muted);line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+.footer{margin-top:56px;background:#0d1a2a;color:#dbe5ef;padding:30px 0 26px}
+.footer-in{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;align-items:flex-start}
+.foot-brand{display:flex;flex-direction:column;gap:4px;min-width:0}
+.foot-brand strong{font-size:1rem;font-weight:900;letter-spacing:.01em;overflow-wrap:anywhere}
+.foot-brand span{font-size:.8rem;color:#9fb2c6;overflow-wrap:anywhere}
+.foot-note{font-size:.76rem;color:#8ea2b8;max-width:56ch;margin-top:4px;overflow-wrap:anywhere}
+.foot-tokens{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.foot-tokens code{font-size:.72rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:7px;padding:3px 8px;color:#cfe0f0}
+.foot-right{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.foot-link{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#bfe9e3;font-size:.84rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:16px}
+.modal[hidden]{display:none}
+.modal-backdrop{position:absolute;inset:0;background:rgba(8,15,24,.62);backdrop-filter:blur(4px)}
+.modal-dialog{position:relative;z-index:1;width:min(620px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--surface);border-radius:22px;padding:26px 26px 22px;box-shadow:var(--shadow-lg)}
+.modal-x{position:absolute;top:10px;right:10px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line);background:var(--surface2);font-size:1.4rem;line-height:1;color:var(--ink-2);padding:0}
+.m-cat{font-size:.72rem;font-weight:900;letter-spacing:.1em;color:var(--teal);margin-bottom:8px;padding-right:48px;overflow-wrap:anywhere}
+.modal-dialog h2{font-size:1.3rem;font-weight:900;line-height:1.3;letter-spacing:-.01em;padding-right:44px;margin-bottom:6px;overflow-wrap:anywhere}
+.m-sub{font-size:.86rem;font-weight:700;color:var(--teal-dark);margin-bottom:10px;overflow-wrap:anywhere}
+.m-desc{font-size:.92rem;color:var(--muted);line-height:1.6;margin-bottom:16px;overflow-wrap:anywhere}
+.modal-dialog h3{font-size:.8rem;font-weight:900;letter-spacing:.08em;color:var(--ink-2);margin-bottom:8px}
+#mBullets{display:grid;gap:6px;margin-bottom:16px}
+#mBullets li{position:relative;padding-left:16px;font-size:.9rem;line-height:1.5;overflow-wrap:anywhere}
+#mBullets li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.m-link{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:12px}
+.m-link-label{font-size:.74rem;font-weight:800;color:var(--muted);flex:0 0 100%}
+#mLinkVal{flex:1 1 140px;min-width:0;font-size:.84rem;font-weight:700;overflow-wrap:anywhere}
+#mLinkVal[hidden]{display:none}
+#mLinkReal{display:inline-flex;align-items:center;min-height:44px;flex:1 1 140px;min-width:0;font-size:.84rem;font-weight:700;color:var(--teal-dark);overflow-wrap:anywhere}
+#mLinkReal[hidden]{display:none}
+.m-link .btn{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:11px;font-size:.84rem}
+.m-note{font-size:.76rem;color:var(--muted);line-height:1.5;margin-bottom:14px;overflow-wrap:anywhere}
+#mCta{width:100%}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:100;background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-size:.86rem;font-weight:700;box-shadow:var(--shadow-lg);max-width:calc(100% - 32px);text-align:center}
+.toast[hidden]{display:none}
+@media (max-width:900px){.process-grid{grid-template-columns:1fr}}
+@media (max-width:860px){.nav{display:none}.faq-list{grid-template-columns:1fr}.contact-card{grid-template-columns:1fr;padding:22px 20px}}
+@media (max-width:640px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
+  .hero-card{padding:28px 22px 26px;border-radius:22px}
+  .hero{padding:14px 0 4px}
+  .hero-cta .btn{flex:1 1 100%}
+  .section{padding:44px 0 6px}
+  .footer{margin-top:44px}
+}
+@media (max-width:430px){
+  .topbar-in{gap:6px 8px}
+  .lang-btn{min-width:44px;padding:0 6px}
+  .brand-txt strong{font-size:.9rem}
+  .modal-dialog{padding:22px 18px 18px}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="16.6" text-anchor="middle" font-size="11.5" font-weight="900" fill="#ffffff" font-family="system-ui, sans-serif">SL</text></svg></span>
+      <span class="brand-txt"><strong>STUDIO LIM</strong><small data-i18n="brandSub">PORTFOLIO HUB</small></span>
+    </div>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#work" data-i18n="navWork">작업 분야</a>
+      <a href="#process" data-i18n="navProcess">프로세스</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
+      <a href="#contact" data-i18n="navContact">문의</a>
+    </nav>
+    <div class="langs" role="group" aria-label="언어 선택">
+        <button class="lang-btn" type="button" data-lang="kr" aria-pressed="true" aria-label="한국어" lang="ko">KR</button>
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false" aria-label="English" lang="en">EN</button>
+        <button class="lang-btn" type="button" data-lang="jp" aria-pressed="false" aria-label="日本語" lang="ja">JP</button>
+        <button class="lang-btn" type="button" data-lang="es" aria-pressed="false" aria-label="Español" lang="es">ES</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-card">
+        <svg class="hero-deco" viewBox="0 0 800 480" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g fill="none" stroke="rgba(134,220,210,.22)" stroke-width="1.2"><circle cx="690" cy="120" r="150"/><circle cx="690" cy="120" r="230"/><circle cx="690" cy="120" r="320" stroke-dasharray="2 9"/><path d="M520 420 C 600 300, 700 260, 820 270"/><path d="M500 470 C 610 340, 720 320, 830 330"/></g><g fill="rgba(134,220,210,.30)"><circle cx="690" cy="120" r="5"/><circle cx="545" cy="232" r="3.5"/><circle cx="770" cy="360" r="3.5"/></g></svg>
+        <div class="hero-inner">
+          <p class="eyebrow" data-i18n="heroEyebrow">STUDIO LIM · WONKYU LIM · YABEOM</p>
+          <h1 data-i18n="heroTitle">브랜드의 첫 3초를,
+4개국어로 설계합니다.</h1>
+          <p class="hero-sub" data-i18n="heroSub">스튜디오 림은 숏폼·릴스, 브랜드·제품 영상, 캐릭터 IP '야부엉', 디지털 상품을 직접 기획하고 제작합니다. 무료 30초 시안으로 방향을 먼저 확인하세요.</p>
+          <ul class="badges" id="heroBadges"></ul>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact" data-i18n="ctaDraft">무료 30초 시안 요청</a>
+            <a class="btn btn-ghost" href="#work" data-i18n="ctaWork">작업 사례 보기</a>
+          </div>
+          <div class="stats" id="heroStats"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow dark" data-i18n="secWorkEyebrow">WORK</p>
+        <h2 data-i18n="secWorkTitle">무엇을 만들어 드리나요</h2>
+        <p class="sec-desc" data-i18n="secWorkDesc">숏폼부터 브랜드 영상, 캐릭터 IP, 디지털 상품까지. 카드를 눌러 산출물을 확인하고 연결 링크를 복사하세요.</p>
+      </div>
+      <div id="workGroups"></div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow dark" data-i18n="secProcessEyebrow">PROCESS</p>
+        <h2 data-i18n="secProcessTitle">무료 30초 시안 &amp; 작업 프로세스</h2>
+        <p class="sec-desc" data-i18n="secProcessDesc">문의 → 무료 30초 시안 → 범위·견적 확정 → 제작 → 납품까지 5단계로 진행합니다.</p>
+      </div>
+      <div class="process-grid">
+        <div class="steps" id="steps"></div>
+        <div class="draft-box" id="draftBox"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow dark" data-i18n="secFaqEyebrow">FAQ</p>
+        <h2 data-i18n="secFaqTitle">자주 묻는 질문 요약</h2>
+        <p class="sec-desc" data-i18n="secFaqDesc">상담 전에 가장 많이 나오는 질문 6가지를 먼저 정리했습니다. 전체 20문항 즉답은 상담 시 안내드립니다.</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <details class="faq-item"><summary><span class="faq-no">01</span><span class="faq-q" data-i18n-faq="0-q">무료 30초 시안 먼저 볼 수 있나요?</span></summary><p class="faq-a" data-i18n-faq="0-a">네. 핵심 1가지(훅 문구·대표 컷·로고 무드 등)를 30초~1분 시안으로 먼저 보여 드립니다. 방향 확인용이며 최종 납품물·상업적 사용 결과물은 아닙니다.</p></details>
+        <details class="faq-item"><summary><span class="faq-no">02</span><span class="faq-q" data-i18n-faq="1-q">수정은 몇 번 되나요?</span></summary><p class="faq-a" data-i18n-faq="1-a">패키지별로 편당 1~3회(티어 기준)이며 상품 페이지에 표기되어 있습니다. 한 번에 모아 주신 피드백을 기준으로 범위 내 조정을 반영하고, 새 콘셉트는 새 작업으로 안내드립니다.</p></details>
+        <details class="faq-item"><summary><span class="faq-no">03</span><span class="faq-q" data-i18n-faq="2-q">저작권·상업적 이용은 괜찮나요?</span></summary><p class="faq-a" data-i18n-faq="2-a">사용 범위(채널·매체·기간)를 견적서·계약서에 명시합니다. 폰트·음원 등 제3자 라이선스는 별도 조건을 따르며, 저는 변호사가 아니므로 권리 보증·법률 자문은 제공하지 않습니다.</p></details>
+        <details class="faq-item"><summary><span class="faq-no">04</span><span class="faq-q" data-i18n-faq="3-q">납기와 급행은 어떻게 되나요?</span></summary><p class="faq-a" data-i18n-faq="3-a">영업일 기준으로 안내하며, 패키지별 작업일을 견적서에 적어 드립니다. 급행은 일정 확인 후 옵션으로 가능 여부와 비용을 안내드립니다.</p></details>
+        <details class="faq-item"><summary><span class="faq-no">05</span><span class="faq-q" data-i18n-faq="4-q">타사보다 비싼가요? 예산이 적어요.</span></summary><p class="faq-a" data-i18n-faq="4-a">가격을 깎기보다 편수·쪽수·옵션을 조정해 예산에 맞춘 구성을 제안드립니다. 포함 항목을 같은 기준으로 비교해 보시고, 다른 견적서를 보내 주시면 차이를 정리해 드립니다.</p></details>
+        <details class="faq-item"><summary><span class="faq-no">06</span><span class="faq-q" data-i18n-faq="5-q">환불·취소 규정은?</span></summary><p class="faq-a" data-i18n-faq="5-a">서비스는 작업 시작 전 전액, 첫 기획·구성안 공유 전 50%, 공유 후에는 남은 작업 범위 기준으로 정산합니다. 디지털 상품은 다운로드 후 단순 변심 환불이 제한되며, 플랫폼 결제는 플랫폼 정책이 우선합니다.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <div class="contact-copy">
+          <p class="eyebrow dark" data-i18n="secContactEyebrow">CONTACT</p>
+          <h2 data-i18n="secContactTitle">문의 &amp; 다음 단계</h2>
+          <p class="sec-desc" data-i18n="contactBody">이메일로 업종·목표·희망 일정을 보내 주시면 영업일 기준으로 답변드립니다. 아래 문의 문구를 복사해 보내셔도 됩니다.</p>
+          <button class="btn btn-teal" id="inquiryBtn" type="button"><span data-i18n="copyInquiry">문의 문구 복사</span></button>
+        </div>
+        <div class="contact-rows">
+          <div class="c-row">
+            <span class="c-label" data-i18n="labelEmail">이메일</span>
+            <code>ystg22@gmail.com</code>
+            <button class="btn btn-outline copy-btn" type="button" data-copy="ystg22@gmail.com"><span data-i18n="copy">복사</span></button>
+          </div>
+          <div class="c-row">
+            <span class="c-label" data-i18n="labelPortfolio">포트폴리오 주소</span>
+            <code>https://ystg22-max.github.io/</code>
+            <button class="btn btn-outline copy-btn" type="button" data-copy="https://ystg22-max.github.io/"><span data-i18n="copy">복사</span></button>
+          </div>
+          <div class="c-row">
+            <span class="c-label" data-i18n="labelBooth">BOOTH 스토어</span>
+            <a class="c-link" href="https://studiolim.booth.pm" target="_blank" rel="noopener">https://studiolim.booth.pm</a>
+            <button class="btn btn-outline copy-btn" type="button" data-copy="https://studiolim.booth.pm"><span data-i18n="copy">복사</span></button>
+          </div>
+        </div>
+      </div>
+      <p class="disclaimer" data-i18n="disclaimer">이 페이지의 가격·일정·권리 안내는 일반 안내이며, 개별 계약 조건은 견적서·계약서가 우선합니다. 법률·세무 자문이 아닙니다.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="foot-brand">
+      <strong>Studio Lim · Wonkyu Lim · Yabeom</strong>
+      <span data-i18n="footBrandLocal">스튜디오 림 · 임원규 · 야부엉</span>
+      <p class="foot-note" data-i18n="footerNote">외부 요청 없이 동작하는 단일 HTML 페이지입니다. 이 페이지에서는 결제나 메시지 전송이 이루어지지 않습니다.</p>
+      <p class="foot-tokens"><code>https://ystg22-max.github.io/</code><code>ystg22@gmail.com</code></p>
+    </div>
+    <div class="foot-right">
+      <a class="foot-link" href="https://studiolim.booth.pm" target="_blank" rel="noopener">BOOTH · studiolim.booth.pm</a>
+      <a class="foot-link" href="#top" data-i18n="footTop">맨 위로</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close="1"></div>
+  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-x" id="modalClose" type="button" aria-label="닫기">×</button>
+    <p class="m-cat" id="mCat"></p>
+    <h2 id="mTitle"></h2>
+    <p class="m-sub" id="mSub"></p>
+    <p class="m-desc" id="mDesc"></p>
+    <h3 id="mDeliverLabel"></h3>
+    <ul id="mBullets"></ul>
+    <div class="m-link">
+      <span class="m-link-label" id="mLinkLabel"></span>
+      <code id="mLinkVal"></code>
+      <a id="mLinkReal" target="_blank" rel="noopener" hidden></a>
+      <button class="btn btn-teal" id="mCopy" type="button"><span data-i18n="copy">복사</span></button>
+    </div>
+    <p class="m-note" id="mNote"></p>
+    <a class="btn btn-teal" id="mCta" href="#contact"></a>
+  </div>
+</div>
+
+<noscript><p class="wrap" style="padding:16px">JavaScript를 켜면 KR·EN·JP·ES 4개 언어로 전환됩니다. / Enable JavaScript to switch between KR, EN, JP and ES.</p></noscript>
+
+<script>
+(function(){
+  "use strict";
+  var HUB = {"langs":["kr","en","jp","es"],"htmlLang":{"kr":"ko","en":"en","jp":"ja","es":"es"},"ui":{"docTitle":{"kr":"스튜디오 림 · 4개국어 포트폴리오 허브","en":"Studio Lim · 4-Language Portfolio Hub","jp":"スタジオ リム · 4言語ポートフォリオハブ","es":"Studio Lim · Hub de portafolio en 4 idiomas"},"brandSub":{"kr":"PORTFOLIO HUB","en":"PORTFOLIO HUB","jp":"PORTFOLIO HUB","es":"PORTFOLIO HUB"},"navWork":{"kr":"작업 분야","en":"Work","jp":"実績","es":"Trabajo"},"navProcess":{"kr":"프로세스","en":"Process","jp":"進め方","es":"Proceso"},"navFaq":{"kr":"FAQ","en":"FAQ","jp":"FAQ","es":"FAQ"},"navContact":{"kr":"문의","en":"Contact","jp":"お問い合わせ","es":"Contacto"},"heroEyebrow":{"kr":"STUDIO LIM · WONKYU LIM · YABEOM","en":"STUDIO LIM · WONKYU LIM · YABEOM","jp":"STUDIO LIM · WONKYU LIM · YABEOM","es":"STUDIO LIM · WONKYU LIM · YABEOM"},"heroTitle":{"kr":"브랜드의 첫 3초를,\n4개국어로 설계합니다.","en":"We design the first three seconds of your brand — in four languages.","jp":"ブランドの最初の3秒を、\n4つの言語で設計します。","es":"Diseñamos los primeros tres segundos de tu marca en cuatro idiomas."},"heroSub":{"kr":"스튜디오 림은 숏폼·릴스, 브랜드·제품 영상, 캐릭터 IP '야부엉', 디지털 상품을 직접 기획하고 제작합니다. 무료 30초 시안으로 방향을 먼저 확인하세요.","en":"Studio Lim plans and produces short-form videos, brand and product films, the Yabeom character IP and digital products. Start with a free 30-second draft to check the direction first.","jp":"スタジオ リムは、ショート動画・リール、ブランド・製品映像、キャラクターIP「ヤブオン」、デジタル商品を企画から制作まで手がけます。まずは無料30秒ラフで方向性をご確認ください。","es":"Studio Lim planifica y produce videos cortos y reels, videos de marca y producto, el personaje Yabeom y productos digitales. Empieza con un borrador gratuito de 30 segundos para confirmar la dirección."},"badge1":{"kr":"숏폼·릴스","en":"Shorts & Reels","jp":"ショート動画・リール","es":"Videos cortos y reels"},"badge2":{"kr":"브랜드·제품 영상","en":"Brand & product films","jp":"ブランド・製品映像","es":"Videos de marca y producto"},"badge3":{"kr":"캐릭터 IP · Yabeom","en":"Character IP · Yabeom","jp":"キャラクターIP・Yabeom","es":"Personaje · Yabeom"},"badge4":{"kr":"디지털 상품 5개 스토어","en":"Digital products · 5 stores","jp":"デジタル商品・5ストア","es":"Productos digitales · 5 tiendas"},"ctaDraft":{"kr":"무료 30초 시안 요청","en":"Request a free 30-second draft","jp":"無料30秒ラフを依頼","es":"Pide un borrador gratis de 30 s"},"ctaWork":{"kr":"작업 사례 보기","en":"View work","jp":"実績を見る","es":"Ver trabajos"},"stat1Num":{"kr":"4","en":"4","jp":"4","es":"4"},"stat1Label":{"kr":"언어 KR·EN·JP·ES","en":"Languages KR·EN·JP·ES","jp":"言語 KR・EN・JP・ES","es":"Idiomas KR·EN·JP·ES"},"stat2Num":{"kr":"17","en":"17","jp":"17","es":"17"},"stat2Label":{"kr":"프로젝트 카드","en":"Project cards","jp":"プロジェクトカード","es":"Fichas de proyecto"},"stat3Num":{"kr":"5","en":"5","jp":"5","es":"5"},"stat3Label":{"kr":"연결 스토어","en":"Connected stores","jp":"連携ストア","es":"Tiendas conectadas"},"stat4Num":{"kr":"30초","en":"30s","jp":"30秒","es":"30 s"},"stat4Label":{"kr":"무료 방향 시안","en":"Free direction draft","jp":"無料方向ラフ","es":"Borrador de dirección gratis"},"secWorkTitle":{"kr":"무엇을 만들어 드리나요","en":"What I make","jp":"つくるもの","es":"Qué puedo crear"},"secWorkDesc":{"kr":"숏폼부터 브랜드 영상, 캐릭터 IP, 디지털 상품까지. 카드를 눌러 산출물을 확인하고 연결 링크를 복사하세요.","en":"From short-form to brand films, character IP and digital products. Open a card to see the deliverables and copy its link.","jp":"ショート動画からブランド映像、キャラクターIP、デジタル商品まで。カードを開いて納品物とリンクを確認・コピーできます。","es":"De videos cortos a videos de marca, personaje IP y productos digitales. Abre una ficha para ver los entregables y copiar su enlace."},"catShorts":{"kr":"숏폼·릴스","en":"Shorts & Reels","jp":"ショート動画・リール","es":"Videos cortos y reels"},"catBrand":{"kr":"브랜드·제품 영상","en":"Brand & product films","jp":"ブランド・製品映像","es":"Videos de marca y producto"},"catYabeom":{"kr":"캐릭터·IP · Yabeom","en":"Character IP · Yabeom","jp":"キャラクターIP・Yabeom","es":"Personaje · Yabeom"},"catStore":{"kr":"디지털 상품 · 스토어","en":"Digital products · stores","jp":"デジタル商品・ストア","es":"Productos digitales · tiendas"},"secWorkEyebrow":{"kr":"WORK","en":"WORK","jp":"WORK","es":"WORK"},"secProcessEyebrow":{"kr":"PROCESS","en":"PROCESS","jp":"PROCESS","es":"PROCESS"},"secProcessTitle":{"kr":"무료 30초 시안 & 작업 프로세스","en":"Free 30-second draft & how we work","jp":"無料30秒ラフ＆制作の流れ","es":"Borrador gratis de 30 s y proceso de trabajo"},"secProcessDesc":{"kr":"문의 → 무료 30초 시안 → 범위·견적 확정 → 제작 → 납품까지 5단계로 진행합니다.","en":"Five steps: inquiry → free 30-second draft → scope and quote → production → delivery.","jp":"お問い合わせ → 無料30秒ラフ → 範囲・見積確定 → 制作 → 納品の5ステップで進めます。","es":"Cinco pasos: consulta → borrador gratis de 30 s → alcance y presupuesto → producción → entrega."},"step1Title":{"kr":"문의","en":"Inquiry","jp":"お問い合わせ","es":"Consulta"},"step1Desc":{"kr":"업종·목표·희망 일정을 ystg22@gmail.com로 보내 주세요.","en":"Send your industry, goal and preferred dates to ystg22@gmail.com.","jp":"業種・目標・希望日程を ystg22@gmail.com までお送りください。","es":"Envía tu rubro, objetivo y fechas preferidas a ystg22@gmail.com."},"step2Title":{"kr":"무료 30초 시안","en":"Free 30-second draft","jp":"無料30秒ラフ","es":"Borrador gratis de 30 s"},"step2Desc":{"kr":"핵심 1가지를 30초~1분 시안으로 먼저 보여 드립니다.","en":"We show one core idea as a 30–60 second draft first.","jp":"核心1点を30秒〜1分のラフで先にお見せします。","es":"Primero te muestro una idea clave en un borrador de 30 a 60 segundos."},"step3Title":{"kr":"범위·견적 확정","en":"Scope & quote","jp":"範囲・見積確定","es":"Alcance y presupuesto"},"step3Desc":{"kr":"포함·제외 항목, 작업일, 수정 횟수를 견적서에 정리합니다.","en":"We list what is included and excluded, working days and revisions in the quote.","jp":"含む・含まない項目、作業日数、修正回数を見積書にまとめます。","es":"Ordenamos lo incluido y excluido, los días hábiles y las revisiones en el presupuesto."},"step4Title":{"kr":"제작","en":"Production","jp":"制作","es":"Producción"},"step4Desc":{"kr":"기획 시트와 소재를 받은 뒤 약속한 작업일 기준으로 제작합니다.","en":"After the planning sheet and materials, we produce on the agreed working days.","jp":"企画シートと素材を受け取り、約束した作業日数で制作します。","es":"Tras recibir la hoja de planificación y los materiales, producimos en los días hábiles acordados."},"step5Title":{"kr":"납품·수정","en":"Delivery & revisions","jp":"納品・修正","es":"Entrega y revisiones"},"step5Desc":{"kr":"범위 내 수정을 반영해 최종 파일과 사용 안내를 보내 드립니다.","en":"We apply in-scope revisions and send the final files with usage notes.","jp":"範囲内の修正を反映し、最終ファイルと利用案内をお送りします。","es":"Aplicamos las revisiones dentro del alcance y enviamos los archivos finales con notas de uso."},"draftTitle":{"kr":"무료 30초 시안이란?","en":"What is the free 30-second draft?","jp":"無料30秒ラフとは？","es":"¿Qué es el borrador gratis de 30 segundos?"},"draftBody":{"kr":"본 작업 전에 방향이 맞는지 확인하는 짧은 시안입니다. 1건·1안 기준으로 제공합니다.","en":"A short draft to check the direction before the full job. One item, one option.","jp":"本制作の前に方向性を確認する短いラフです。1件・1案で提供します。","es":"Un borrador breve para confirmar la dirección antes del trabajo completo. Una pieza, una opción."},"inclLabel":{"kr":"포함","en":"Included","jp":"含む","es":"Incluye"},"exclLabel":{"kr":"제외","en":"Not included","jp":"含まない","es":"No incluye"},"incl1":{"kr":"첫 3초 훅 문구 1안","en":"One first-3-second hook line","jp":"冒頭3秒フック文言 1案","es":"Una frase de gancho para los primeros 3 segundos"},"incl2":{"kr":"대표 컷 구성 또는 로고 무드 1안","en":"One key-shot layout or logo direction","jp":"代表カット構成またはロゴ方向 1案","es":"Una propuesta de planos principales o dirección de logo"},"incl3":{"kr":"예상 범위·일정 한 줄 요약","en":"A one-line note on expected scope and timeline","jp":"想定範囲・日程の一行メモ","es":"Una línea con alcance y plazo estimados"},"excl1":{"kr":"최종 납품물·상업적 사용 아님","en":"Not a final deliverable or for commercial use","jp":"最終納品物・商用利用ではありません","es":"No es un entregable final ni sirve para uso comercial"},"excl2":{"kr":"반복 시안·본편 제작은 유료 작업으로 진행","en":"Extra drafts and production proceed as paid work","jp":"追加ラフ・本編制作は有料作業として進めます","es":"Borradores adicionales y producción se cotizan aparte"},"secFaqEyebrow":{"kr":"FAQ","en":"FAQ","jp":"FAQ","es":"FAQ"},"secFaqTitle":{"kr":"자주 묻는 질문 요약","en":"Quick FAQ","jp":"よくある質問（要約）","es":"Preguntas frecuentes (resumen)"},"secFaqDesc":{"kr":"상담 전에 가장 많이 나오는 질문 6가지를 먼저 정리했습니다. 전체 20문항 즉답은 상담 시 안내드립니다.","en":"Six questions that come up most before we start. The full set of 20 instant answers is shared during consultation.","jp":"ご相談前に多い質問6つを先にまとめました。全20問の即答はご相談時にお伝えします。","es":"Seis preguntas que aparecen más antes de empezar. El set completo de 20 respuestas se comparte en la consulta."},"secContactEyebrow":{"kr":"CONTACT","en":"CONTACT","jp":"CONTACT","es":"CONTACT"},"secContactTitle":{"kr":"문의 & 다음 단계","en":"Contact & next step","jp":"お問い合わせ＆次のステップ","es":"Contacto y siguiente paso"},"contactBody":{"kr":"이메일로 업종·목표·희망 일정을 보내 주시면 영업일 기준으로 답변드립니다. 아래 문의 문구를 복사해 보내셔도 됩니다.","en":"Send your industry, goal and preferred dates by email and we will reply within business days. You can also copy the inquiry text below and send it as is.","jp":"業種・目標・希望日程をメールでお送りいただければ、営業日ベースでご返信します。下の問い合わせ文面をコピーして送っていただいても構いません。","es":"Envía tu rubro, objetivo y fechas preferidas por correo y te responderemos en días hábiles. También puedes copiar el texto de consulta de abajo y enviarlo tal cual."},"labelEmail":{"kr":"이메일","en":"Email","jp":"メール","es":"Correo"},"labelPortfolio":{"kr":"포트폴리오 주소","en":"Portfolio URL","jp":"ポートフォリオURL","es":"URL del portafolio"},"labelBooth":{"kr":"BOOTH 스토어","en":"BOOTH store","jp":"BOOTHストア","es":"Tienda BOOTH"},"copyInquiry":{"kr":"문의 문구 복사","en":"Copy inquiry text","jp":"問い合わせ文面をコピー","es":"Copiar texto de consulta"},"inquiryTemplate":{"kr":"안녕하세요, https://ystg22-max.github.io/에서 스튜디오 림 포트폴리오를 보고 문의드립니다.\n- 업종/브랜드:\n- 만들고 싶은 것:\n- 희망 일정:\n- 예산 범위:\n- 참고 링크:\n회신 기다리겠습니다. 감사합니다.","en":"Hello, I found the Studio Lim portfolio at https://ystg22-max.github.io/ and would like to ask about a project.\n- Business/brand:\n- What I want to make:\n- Preferred timeline:\n- Budget range:\n- Reference link:\nI look forward to your reply. Thank you.","jp":"こんにちは。https://ystg22-max.github.io/ でスタジオ リムのポートフォリオを見て、お問い合わせします。\n- 業種／ブランド：\n- 作りたいもの：\n- 希望日程：\n- 予算範囲：\n- 参考リンク：\nご返信お待ちしております。よろしくお願いします。","es":"Hola, vi el portafolio de Studio Lim en https://ystg22-max.github.io/ y quiero consultar por un proyecto.\n- Rubro o marca:\n- Lo que quiero crear:\n- Fechas preferidas:\n- Presupuesto aproximado:\n- Enlace de referencia:\nQuedo atento a tu respuesta. Gracias."},"disclaimer":{"kr":"이 페이지의 가격·일정·권리 안내는 일반 안내이며, 개별 계약 조건은 견적서·계약서가 우선합니다. 법률·세무 자문이 아닙니다.","en":"Prices, timelines and rights notes on this page are general information; the quote and contract govern each engagement. This is not legal or tax advice.","jp":"このページの価格・日程・権利の案内は一般的な情報であり、個別の契約条件は見積書・契約書が優先します。法的・税務的助言ではありません。","es":"Los precios, plazos y notas de derechos de esta página son información general; en cada trabajo rigen el presupuesto y el contrato. No es asesoría legal ni tributaria."},"footerNote":{"kr":"외부 요청 없이 동작하는 단일 HTML 페이지입니다. 이 페이지에서는 결제나 메시지 전송이 이루어지지 않습니다.","en":"A single HTML page that runs without external requests. No payment or message is sent from this page.","jp":"外部リクエストなしで動作する単一HTMLページです。このページから決済やメッセージ送信は行われません。","es":"Una sola página HTML que funciona sin peticiones externas. Desde esta página no se envía ningún pago ni mensaje."},"footBrandLocal":{"kr":"스튜디오 림 · 임원규 · 야부엉","en":"Studio Lim · Wonkyu Lim · Yabeom","jp":"スタジオ リム · ウォンギュ・リム · ヤブオン","es":"Studio Lim · Wonkyu Lim · Yabeom"},"footTop":{"kr":"맨 위로","en":"Back to top","jp":"ページ上部へ","es":"Volver arriba"},"mDeliver":{"kr":"주요 산출물","en":"Key deliverables","jp":"主な納品物","es":"Entregables principales"},"mLink":{"kr":"연결 링크","en":"Link","jp":"リンク","es":"Enlace"},"mCta":{"kr":"이 내용으로 문의하기","en":"Ask about this","jp":"この内容で問い合わせる","es":"Consultar por esto"},"mNote":{"kr":"표시된 범위·일정은 상담 후 확정되며, 개별 계약 조건은 견적서·계약서가 우선합니다.","en":"Scope and timeline are confirmed after consultation; the quote and contract govern.","jp":"表示の範囲・日程は相談後に確定し、個別契約は見積書・契約書が優先します。","es":"El alcance y los plazos se confirman tras la consulta; rigen el presupuesto y el contrato."},"close":{"kr":"닫기","en":"Close","jp":"閉じる","es":"Cerrar"},"copy":{"kr":"복사","en":"Copy","jp":"コピー","es":"Copiar"},"copied":{"kr":"복사했습니다","en":"Copied","jp":"コピーしました","es":"Copiado"},"copyLink":{"kr":"링크 복사","en":"Copy link","jp":"リンクをコピー","es":"Copiar enlace"},"open":{"kr":"상세 보기","en":"Details","jp":"詳細を見る","es":"Ver detalle"},"linkReal":{"kr":"공식 주소","en":"Official URL","jp":"公式URL","es":"URL oficial"},"linkToken":{"kr":"안내 링크","en":"Info link","jp":"案内リンク","es":"Enlace informativo"},"copyFailed":{"kr":"복사할 수 없습니다","en":"Could not copy","jp":"コピーできません","es":"No se pudo copiar"},"navLabel":{"kr":"주요 메뉴","en":"Primary","jp":"メインメニュー","es":"Menú principal"},"langLabel":{"kr":"언어 선택","en":"Language","jp":"言語","es":"Idioma"},"catIndex1":{"kr":"01","en":"01","jp":"01","es":"01"},"catIndex2":{"kr":"02","en":"02","jp":"02","es":"02"},"catIndex3":{"kr":"03","en":"03","jp":"03","es":"03"},"catIndex4":{"kr":"04","en":"04","jp":"04","es":"04"}},"faq":[{"kr":{"q":"무료 30초 시안 먼저 볼 수 있나요?","a":"네. 핵심 1가지(훅 문구·대표 컷·로고 무드 등)를 30초~1분 시안으로 먼저 보여 드립니다. 방향 확인용이며 최종 납품물·상업적 사용 결과물은 아닙니다."},"en":{"q":"Can I see a free 30-second draft first?","a":"Yes. We show one core idea (hook line, key shot or logo direction) as a 30–60 second draft first. It is for checking direction only and is not a final deliverable or licensed for commercial use."},"jp":{"q":"無料30秒ラフを先に見られますか？","a":"はい。フック文言・代表カット・ロゴ方向など核心1点を30秒〜1分のラフで先にお見せします。方向確認用であり、最終納品物・商用利用可能な成果物ではありません。"},"es":{"q":"¿Puedo ver primero un borrador gratis de 30 segundos?","a":"Sí. Primero te muestro una idea clave (frase de gancho, plano principal o dirección de logo) en un borrador de 30 a 60 segundos. Es solo para confirmar la dirección; no es un entregable final ni sirve para uso comercial."}},{"kr":{"q":"수정은 몇 번 되나요?","a":"패키지별로 편당 1~3회(티어 기준)이며 상품 페이지에 표기되어 있습니다. 한 번에 모아 주신 피드백을 기준으로 범위 내 조정을 반영하고, 새 콘셉트는 새 작업으로 안내드립니다."},"en":{"q":"How many revisions are included?","a":"Each package includes 1–3 revisions per item by tier, as listed on the product page. Revisions apply to one collected feedback list within scope; a new concept is quoted as new work."},"jp":{"q":"修正は何回できますか？","a":"プラン別に1点あたり1〜3回（プラン基準）で、商品ページにも記載しています。まとめてお送りいただいたフィードバック1回分を範囲内で反映し、新しいコンセプトは新規作業としてご案内します。"},"es":{"q":"¿Cuántas revisiones incluye?","a":"Cada paquete incluye de 1 a 3 revisiones por pieza según el plan, tal como figura en la página del producto. Las revisiones aplican a una lista de comentarios reunida dentro del alcance; un concepto nuevo se cotiza como trabajo nuevo."}},{"kr":{"q":"저작권·상업적 이용은 괜찮나요?","a":"사용 범위(채널·매체·기간)를 견적서·계약서에 명시합니다. 폰트·음원 등 제3자 라이선스는 별도 조건을 따르며, 저는 변호사가 아니므로 권리 보증·법률 자문은 제공하지 않습니다."},"en":{"q":"What about copyright and commercial use?","a":"The scope of use (channels, media, period) is written in the quote and contract. Third-party licenses such as fonts and music follow their own terms. I am not a lawyer, so no rights guarantee or legal advice is provided."},"jp":{"q":"著作権・商用利用は大丈夫ですか？","a":"利用範囲（チャンネル・媒体・期間）を見積書・契約書に明記します。フォント・音楽などの第三者ライセンスは各条件に従います。私は弁護士ではないため、権利保証や法的助言は提供できません。"},"es":{"q":"¿Qué pasa con los derechos de autor y el uso comercial?","a":"El alcance de uso (canales, medios, plazo) se indica en el presupuesto y el contrato. Las licencias de terceros, como fuentes y música, siguen sus propias condiciones. No soy abogado, así que no ofrezco garantía de derechos ni asesoría legal."}},{"kr":{"q":"납기와 급행은 어떻게 되나요?","a":"영업일 기준으로 안내하며, 패키지별 작업일을 견적서에 적어 드립니다. 급행은 일정 확인 후 옵션으로 가능 여부와 비용을 안내드립니다."},"en":{"q":"How long is delivery, and is rush work possible?","a":"We quote in business days and list the working days per package in the quote. Rush work is an option after checking the schedule; availability and cost are confirmed first."},"jp":{"q":"納期と特急対応はどうなりますか？","a":"営業日ベースでご案内し、プラン別の作業日数を見積書に記載します。特急は日程確認のうえオプションとして可否と費用をご案内します。"},"es":{"q":"¿Cuál es el plazo de entrega y se puede hacer con urgencia?","a":"Indicamos los plazos en días hábiles y anotamos los días por paquete en el presupuesto. La urgencia es una opción: primero revisamos la agenda y confirmamos disponibilidad y costo."}},{"kr":{"q":"타사보다 비싼가요? 예산이 적어요.","a":"가격을 깎기보다 편수·쪽수·옵션을 조정해 예산에 맞춘 구성을 제안드립니다. 포함 항목을 같은 기준으로 비교해 보시고, 다른 견적서를 보내 주시면 차이를 정리해 드립니다."},"en":{"q":"Is it more expensive than others? My budget is small.","a":"Rather than cutting the price, we adjust the number of items, pages and options to fit your budget. Compare what is included on the same basis; send another quote and we will sort out the differences."},"jp":{"q":"他社より高いですか？予算が少ないです。","a":"値引きではなく、本数・ページ数・オプションの調整で予算に合う構成をご提案します。含まれる項目を同じ基準で比較いただき、他社の見積書をお送りいただければ違いを整理します。"},"es":{"q":"¿Es más caro que otros? Mi presupuesto es bajo.","a":"En lugar de bajar el precio, ajusto la cantidad de piezas, páginas y opciones para que encaje en tu presupuesto. Compara lo incluido con el mismo criterio; si envías otro presupuesto, te ordeno las diferencias."}},{"kr":{"q":"환불·취소 규정은?","a":"서비스는 작업 시작 전 전액, 첫 기획·구성안 공유 전 50%, 공유 후에는 남은 작업 범위 기준으로 정산합니다. 디지털 상품은 다운로드 후 단순 변심 환불이 제한되며, 플랫폼 결제는 플랫폼 정책이 우선합니다."},"en":{"q":"What are the refund and cancellation rules?","a":"For services: full refund before work starts, 50% before the first plan or concept is shared, and a settlement based on the remaining scope after that. Digital products cannot be refunded for a change of mind after download; platform payments follow platform policy."},"jp":{"q":"返金・キャンセルの規定は？","a":"サービスは作業開始前が全額、最初の企画・構成案共有前が50%、共有後は残作業範囲に基づき精算します。デジタル商品はダウンロード後の単純な気変わりによる返金は制限され、プラットフォーム決済はプラットフォームの規定が優先します。"},"es":{"q":"¿Cuál es la política de reembolso y cancelación?","a":"En servicios: reembolso total antes de iniciar, 50 % antes de compartir el primer plan o propuesta, y liquidación según el alcance restante después. En productos digitales no hay reembolso por cambio de opinión tras la descarga; en pagos de plataforma rige la política de la plataforma."}}],"projects":[{"id":"shorts-01","cat":"shorts","link":"https://kmong.com/gig/978698","link_is_url":true,"i18n":{"kr":{"title":"소상공인 매장 숏폼 월 4편 정기 제작","sub":"매장 촬영 가이드 + 월 4편 9:16 숏폼","desc":"매장에서 직접 찍은 원본을 세로 9:16 숏폼으로 정리해 월 4편 납품합니다. 기획 시트, 촬영 가이드, 커버, 업로드 캘린더까지 한 세트로 드립니다.","bullets":["1080×1920 세로 숏폼 월 4편","편당 수정 1~3회(티어별) · 첫 3초 후킹 타이틀","7~12컷 촬영 가이드 + 월간 업로드 캘린더"]},"en":{"title":"Monthly short-form package for local shops — 4 videos","sub":"Store filming guide + 4 vertical 9:16 videos a month","desc":"We turn footage you shoot at your shop into vertical 9:16 short videos and deliver 4 per month. Each set includes a planning sheet, filming guide, covers and a posting calendar.","bullets":["4 vertical 1080×1920 videos a month","1–3 revisions per video (by tier) · 3-second hook","7–12 shot filming guide + monthly posting calendar"]},"jp":{"title":"小規模店舗向け ショート動画 月4本 定期制作","sub":"店舗撮影ガイド＋縦型9:16を月4本","desc":"店舗で撮影した素材を縦型9:16のショート動画にまとめ、月4本納品します。企画シート、撮影ガイド、カバー、投稿カレンダーまで一式でお届けします。","bullets":["1080×1920 縦型ショート動画 月4本","修正1〜3回/本（プラン別）・冒頭3秒フック","7〜12カット撮影ガイド＋月間投稿カレンダー"]},"es":{"title":"Paquete mensual de 4 videos cortos para negocios locales","sub":"Guía de grabación + 4 videos verticales al mes","desc":"Convertimos el material grabado en tu negocio en videos cortos verticales 9:16 y entregamos 4 al mes. Incluye hoja de planificación, guía de grabación, portadas y calendario de publicación.","bullets":["4 videos verticales 1080×1920 al mes","1 a 3 revisiones por video (según plan) · gancho en los primeros 3 s","Guía de grabación de 7 a 12 planos + calendario mensual"]}}},{"id":"shorts-02","cat":"shorts","link":"https://ystg22-max.github.io/","link_is_url":true,"i18n":{"kr":{"title":"4채널 쇼츠 80편 캘린더 기획·대본","sub":"훅 · 자막 20자 · 해시태그 3개 · 제목 A/B","desc":"분기 80편을 4개 채널 톤에 맞춰 기획하고, 편별 훅·컷·자막·해시태그·제목 A/B안을 대본과 렌더용 JSON으로 납품합니다.","bullets":["80편 대본 + 렌더 잡 JSON","11~20초 고잔존 훅 · 자막 20자 이내","제목 A/B 80쌍 · 해시태그 3개"]},"en":{"title":"80-video short-form calendar, concepts and scripts for 4 channels","sub":"Hook · 20-character subtitles · 3 hashtags · title A/B","desc":"We plan 80 videos per quarter in the tone of your four channels and deliver hooks, cuts, subtitles, hashtags and title A/B options as scripts and render-ready JSON.","bullets":["80 scripts + render-job JSON","11–20 second high-retention hook · subtitles under 20 characters","80 title A/B pairs · 3 hashtags"]},"jp":{"title":"4チャンネル ショート動画80本 カレンダー企画・台本","sub":"フック・字幕20文字・ハッシュタグ3個・タイトルA/B","desc":"四半期80本を4チャンネルのトーンに合わせて企画し、各本のフック・カット・字幕・ハッシュタグ・タイトルA/B案を台本とレンダリング用JSONで納品します。","bullets":["80本の台本＋レンダリング用JSON","11〜20秒の高滞在フック・字幕20文字以内","タイトルA/B 80組・ハッシュタグ3個"]},"es":{"title":"Calendario y guiones de 80 videos cortos para 4 canales","sub":"Gancho · subtítulo de 20 caracteres · 3 hashtags · título A/B","desc":"Planificamos 80 videos por trimestre según el tono de tus 4 canales y entregamos gancho, planos, subtítulos, hashtags y títulos A/B en guiones y JSON para renderizar.","bullets":["80 guiones + JSON para renderizar","Gancho de 11 a 20 s · subtítulos de 20 caracteres","80 pares de título A/B · 3 hashtags"]}}},{"id":"shorts-03","cat":"shorts","link":"https://kmong.com/gig/978698","link_is_url":true,"i18n":{"kr":{"title":"브랜드·제품 30초 숏폼 광고 1편","sub":"단건 체험 · 대표 제품 · 신메뉴 · 행사","desc":"대표 제품이나 신메뉴를 30초 세로 숏폼으로 소개하는 단건 패키지입니다. 기획 1회와 자막·커버까지 포함해 먼저 결과를 확인하시기 좋습니다.","bullets":["30초 내외 9:16 MP4 1편","한국어 자막 · 커버 1장","기획 1회 · 수정 1회"]},"en":{"title":"30-second brand or product short ad — 1 video","sub":"Single trial · hero product · new menu · event","desc":"A single package that introduces your hero product or new menu in a 30-second vertical short. Includes one planning session, subtitles and a cover so you can check the result first.","bullets":["One 9:16 MP4, about 30 seconds","Subtitles and 1 cover","1 planning session · 1 revision"]},"jp":{"title":"ブランド・製品 30秒ショート広告 1本","sub":"単発お試し・代表商品・新メニュー・イベント","desc":"代表商品や新メニューを30秒の縦型ショート動画で紹介する単発パッケージです。企画1回と字幕・カバーまで含み、まず結果を確認しやすい構成です。","bullets":["30秒前後 9:16 MP4 1本","日本語字幕・カバー1枚","企画1回・修正1回"]},"es":{"title":"Anuncio corto de 30 s para marca o producto (1 video)","sub":"Prueba individual · producto destacado · menú nuevo · evento","desc":"Paquete individual que presenta tu producto estrella o menú nuevo en un video vertical de 30 segundos. Incluye una planificación, subtítulos y portada para que pruebes el resultado primero.","bullets":["1 MP4 vertical 9:16 de unos 30 s","Subtítulos y 1 portada","1 planificación · 1 revisión"]}}},{"id":"shorts-04","cat":"shorts","link":"https://soomgo.com/profile/users/19621598","link_is_url":true,"i18n":{"kr":{"title":"숏폼 커버·썸네일 A/B 세트","sub":"9:16 커버 · 16:9 썸네일 · 제목 A/B","desc":"같은 영상도 첫 화면에 따라 클릭이 달라집니다. 문구·구도가 다른 A/B 세트로 제작해 업로드 뒤 반응을 비교할 수 있게 합니다.","bullets":["9:16 커버 A/B · 16:9 썸네일 A/B","제목·설명 A/B 세트","클릭률 점검 체크리스트 12항목"]},"en":{"title":"Short-form cover and thumbnail A/B set","sub":"9:16 cover · 16:9 thumbnail · title A/B","desc":"The same video performs differently depending on its first frame. We produce an A/B set with different copy and composition so you can compare results after posting.","bullets":["9:16 cover A/B · 16:9 thumbnail A/B","Title and description A/B set","12-point click-through checklist"]},"jp":{"title":"ショート動画 カバー・サムネイル A/Bセット","sub":"9:16カバー・16:9サムネ・タイトルA/B","desc":"同じ動画でも最初の画面でクリック率が変わります。文言と構図の異なるA/Bセットで制作し、投稿後の反応を比較できます。","bullets":["9:16カバー A/B・16:9サムネ A/B","タイトル・説明文 A/Bセット","クリック率チェックリスト12項目"]},"es":{"title":"Set A/B de portadas y miniaturas para videos cortos","sub":"Portada 9:16 · miniatura 16:9 · título A/B","desc":"El mismo video rinde distinto según la primera pantalla. Producimos un set A/B con texto y composición diferentes para comparar resultados tras publicar.","bullets":["Portada 9:16 A/B · miniatura 16:9 A/B","Set de título y descripción A/B","Lista de 12 puntos para revisar el CTR"]}}},{"id":"brand-01","cat":"brandfilm","link":"https://kmong.com/gig/978698","link_is_url":true,"i18n":{"kr":{"title":"브랜드 리브랜딩 3종 (로고·컬러·명함·프로필)","sub":"로고 무드 · 컬러/타이포 · 명함 · SNS 프로필","desc":"새 브랜드나 리뉴얼에 필요한 기본 시각 시스템을 한 번에 정리합니다. 로고 무드, 컬러·타이포, 명함, SNS 프로필, 간단 브랜드 가이드 PDF까지 납품합니다.","bullets":["로고 방향안 · 컬러 5~6색 · 타이포 2~3종","명함(인쇄용 PDF) · SNS 프로필·커버","브랜드 가이드 PDF 4~12쪽"]},"en":{"title":"Brand refresh in 3 pieces (logo · color · card · profile)","sub":"Logo direction · color/type · business card · social profile","desc":"We organize the basic visual system for a new or renewed brand in one go: logo direction, color and typography, business card, social profile and a short brand guide PDF.","bullets":["Logo direction · 5–6 colors · 2–3 typefaces","Business card (print PDF) · social profile and cover","Brand guide PDF, 4–12 pages"]},"jp":{"title":"ブランド リブランディング3点セット（ロゴ・カラー・名刺・プロフィール）","sub":"ロゴ方向・カラー/タイポ・名刺・SNSプロフィール","desc":"新ブランドやリニューアルに必要な基本ビジュアルをまとめて整えます。ロゴ方向、カラー・タイポ、名刺、SNSプロフィール、簡単なブランドガイドPDFまで納品します。","bullets":["ロゴ方向案・カラー5〜6色・タイポ2〜3種","名刺（印刷用PDF）・SNSプロフィール/カバー","ブランドガイドPDF 4〜12ページ"]},"es":{"title":"Rediseño de marca en 3 piezas (logo · color · tarjeta · perfil)","sub":"Dirección de logo · color/tipografía · tarjeta · perfil de redes","desc":"Ordenamos de una vez el sistema visual básico para una marca nueva o renovada. Entregamos dirección de logo, color y tipografía, tarjeta, perfil de redes y un PDF de guía de marca.","bullets":["Propuesta de logo · 5 a 6 colores · 2 a 3 tipografías","Tarjeta (PDF para imprenta) · perfil y portada de redes","Guía de marca PDF de 4 a 12 páginas"]}}},{"id":"brand-02","cat":"brandfilm","link":"https://ystg22-max.github.io/","link_is_url":true,"i18n":{"kr":{"title":"제품 론칭·상세 영상 30·60초 컷","sub":"제품 소개 · 4개국어 자막 옵션","desc":"제품의 특징과 사용 장면을 30초·60초 버전으로 정리하는 제품 영상입니다. 16:9 본편과 9:16 세로 컷을 함께 납품하며, 해외 판매용 자막 확장도 가능합니다.","bullets":["16:9 본편 + 9:16 세로 컷","자막 · 타이틀 · 로고 엔딩","4개국어 자막 옵션"]},"en":{"title":"Product launch and detail film in 30 and 60 second cuts","sub":"Product story · optional subtitles in 4 languages","desc":"A product film that summarizes features and usage scenes in 30- and 60-second versions. We deliver a 16:9 master and 9:16 vertical cuts, with optional subtitles for overseas sales.","bullets":["16:9 master + 9:16 vertical cuts","Subtitles · titles · logo ending","Optional subtitles in 4 languages"]},"jp":{"title":"製品ローンチ・詳細映像 30・60秒カット","sub":"製品紹介・4言語字幕オプション","desc":"製品の特徴と使用シーンを30秒・60秒の2バージョンにまとめる製品映像です。16:9本編と9:16縦型カットを併せて納品し、海外販売向け字幕の拡張も可能です。","bullets":["16:9本編＋9:16縦型カット","字幕・タイトル・ロゴエンディング","4言語字幕オプション"]},"es":{"title":"Video de lanzamiento y detalle de producto en cortes de 30 y 60 s","sub":"Presentación de producto · opción de subtítulos en 4 idiomas","desc":"Video de producto que resume características y escenas de uso en versiones de 30 y 60 segundos. Entregamos versión 16:9 y cortes verticales 9:16, con opción de subtítulos para venta internacional.","bullets":["Versión 16:9 + cortes verticales 9:16","Subtítulos · títulos · cierre con logo","Opción de subtítulos en 4 idiomas"]}}},{"id":"brand-03","cat":"brandfilm","link":"https://ystg22-max.github.io/","link_is_url":true,"i18n":{"kr":{"title":"고객사 인터뷰·케이스 스터디 영상","sub":"기업 홍보 · B2B 신뢰 구축","desc":"고객사 인터뷰와 실제 사용 사례를 중심으로 기업의 신뢰를 쌓는 케이스 영상입니다. 질문지, 컷 구성, 자막, 하이라이트 숏폼까지 한 세트로 구성합니다.","bullets":["인터뷰 질문지 · 컷 구성안","하이라이트 숏폼 1~2편","자막 · 기업 로고 엔딩"]},"en":{"title":"Client interview and case study film","sub":"Corporate communication · B2B trust","desc":"A case film that builds trust through client interviews and real usage stories. It includes a question guide, shot plan, subtitles and a short highlight video.","bullets":["Interview question guide · shot plan","1–2 highlight shorts","Subtitles · corporate logo ending"]},"jp":{"title":"顧客インタビュー・ケーススタディ映像","sub":"企業広報・B2Bの信頼づくり","desc":"顧客インタビューと実際の活用事例を中心に企業の信頼を積み上げるケース映像です。質問票、カット構成、字幕、ハイライトショートまで一式で構成します。","bullets":["インタビュー質問票・カット構成案","ハイライトショート1〜2本","字幕・企業ロゴエンディング"]},"es":{"title":"Video de entrevista con cliente y caso de estudio","sub":"Comunicación corporativa · confianza B2B","desc":"Video de caso que construye confianza con entrevistas a clientes y usos reales. Incluye cuestionario, guion de planos, subtítulos y un video corto de resumen.","bullets":["Cuestionario de entrevista · propuesta de planos","1 o 2 videos cortos de resumen","Subtítulos · cierre con logo corporativo"]}}},{"id":"brand-04","cat":"brandfilm","link":"https://soomgo.com/profile/users/19621598","link_is_url":true,"i18n":{"kr":{"title":"3D 모션 타이틀·인트로 + 고클릭 썸네일","sub":"인트로·아웃트로·로어서드·썸네일 2~10종","desc":"영상의 시작과 끝을 정리하는 3D 모션 타이틀과 눈에 띄는 썸네일 세트입니다. 유튜브·브랜드 영상에 바로 붙일 수 있는 규격으로 납품합니다.","bullets":["3D 인트로·아웃트로·로어서드","썸네일 2~10종 (1280×720)","색상·문구 커스터마이즈"]},"en":{"title":"3D motion titles · intro + high-click thumbnails","sub":"Intro · outro · lower thirds · 2–10 thumbnails","desc":"A set of 3D motion titles that frame the start and end of your video, plus thumbnails that stand out. Delivered in formats ready for YouTube and brand films.","bullets":["3D intro, outro and lower thirds","2–10 thumbnails (1280×720)","Color and copy customization"]},"jp":{"title":"3Dモーションタイトル・イントロ ＋ 高クリックサムネイル","sub":"イントロ・アウトロ・ローワーサード・サムネ2〜10種","desc":"動画の始まりと終わりを整える3Dモーションタイトルと目を引くサムネイルセットです。YouTubeやブランド映像にすぐ使える規格で納品します。","bullets":["3Dイントロ・アウトロ・ローワーサード","サムネイル2〜10種（1280×720）","色・文言のカスタマイズ"]},"es":{"title":"Títulos animados 3D · intro + miniaturas de alto clic","sub":"Intro · outro · rótulos · 2 a 10 miniaturas","desc":"Set de títulos animados 3D que ordenan el inicio y el cierre del video, más miniaturas que destacan. Entregamos en formatos listos para YouTube y videos de marca.","bullets":["Intro, outro y rótulos en 3D","Miniaturas de 2 a 10 piezas (1280×720)","Personalización de color y texto"]}}},{"id":"yabeom-01","cat":"yabeom","link":"https://studiolim.booth.pm","link_is_url":true,"i18n":{"kr":{"title":"Yabeom Saju Note 01 · 2027 연간 워크북 (4개국어)","sub":"맞춤 입력형 PDF · KR·EN·JP·ES","desc":"전통 명리·오행을 소재로 한 자기성찰 워크북입니다. 2027년 개요, 24절기 표, 사주 입력 워크시트, 12개월 워크시트를 4개국어 PDF로 담았습니다.","bullets":["4개국어 PDF (KR·EN·JP·ES)","사주 입력 워크시트 + 12개월 워크시트","엔터테인먼트·자기성찰 콘텐츠"]},"en":{"title":"Yabeom Saju Note 01 · 2027 Annual Workbook (4 languages)","sub":"Fill-in PDF · KR·EN·JP·ES","desc":"A self-reflection workbook inspired by traditional five-element ideas. It includes the 2027 overview, a 24-solar-term table, a chart input sheet and 12 monthly worksheets in a four-language PDF.","bullets":["4-language PDF (KR·EN·JP·ES)","Chart input sheet + 12 monthly worksheets","Entertainment and self-reflection content"]},"jp":{"title":"Yabeom Saju Note 01・2027 年間ワークブック（4言語）","sub":"入力式PDF・KR・EN・JP・ES","desc":"伝統的な命理・五行を題材にした自己省察ワークブックです。2027年の概要、二十四節気表、四柱入力シート、12か月ワークシートを4言語PDFに収めました。","bullets":["4言語PDF（KR・EN・JP・ES）","四柱入力シート＋12か月ワークシート","娯楽・自己省察コンテンツ"]},"es":{"title":"Yabeom Saju Note 01 · Cuaderno anual 2027 (4 idiomas)","sub":"PDF interactivo · KR·EN·JP·ES","desc":"Cuaderno de autoobservación basado en la tradición de los cinco elementos. Incluye panorama 2027, tabla de 24 términos solares, hoja de datos y hojas para 12 meses en PDF en 4 idiomas.","bullets":["PDF en 4 idiomas (KR·EN·JP·ES)","Hoja de datos + hojas de 12 meses","Contenido de entretenimiento y autoobservación"]}}},{"id":"yabeom-02","cat":"yabeom","link":"https://studiolim.booth.pm","link_is_url":true,"i18n":{"kr":{"title":"Yabeom Saju Note 02 · 재물·소비습관 워크북 (4개국어)","sub":"오행 소비 기질 · 30일 소비 리셋","desc":"오행 기질별 소비·저축 스타일과 소비 습관 자가 점검, 12개월 현금흐름표를 담은 워크북입니다. 투자 추천이나 수익 보장은 포함하지 않습니다.","bullets":["4개국어 PDF (KR·EN·JP·ES)","소비 기질 10문항 · 리스크 20항목","12개월 현금흐름표"]},"en":{"title":"Yabeom Saju Note 02 · Money and spending habits workbook (4 languages)","sub":"Spending temperament · 30-day reset","desc":"A workbook with spending and saving styles by five-element temperament, a spending habit self-check and a 12-month cash flow table. No investment recommendations or return guarantees.","bullets":["4-language PDF (KR·EN·JP·ES)","10 spending questions · 20 risk items","12-month cash flow table"]},"jp":{"title":"Yabeom Saju Note 02・金運・消費習慣ワークブック（4言語）","sub":"五行の消費気質・30日消費リセット","desc":"五行タイプ別の消費・貯蓄スタイル、消費習慣セルフチェック、12か月キャッシュフロー表を収めたワークブックです。投資推奨や収益保証は含みません。","bullets":["4言語PDF（KR・EN・JP・ES）","消費気質10問・リスク20項目","12か月キャッシュフロー表"]},"es":{"title":"Yabeom Saju Note 02 · Cuaderno de finanzas y hábitos de consumo (4 idiomas)","sub":"Temperamento de consumo · reinicio de 30 días","desc":"Cuaderno con estilos de consumo y ahorro según el temperamento de los cinco elementos, autoevaluación de hábitos y tabla de flujo de caja de 12 meses. No incluye recomendaciones de inversión ni garantías de rentabilidad.","bullets":["PDF en 4 idiomas (KR·EN·JP·ES)","10 preguntas de consumo · 20 puntos de riesgo","Tabla de flujo de caja de 12 meses"]}}},{"id":"yabeom-03","cat":"yabeom","link":"https://studiolim.booth.pm","link_is_url":true,"i18n":{"kr":{"title":"Yabeom Saju Note 03 · 2027 1~2월 59일 캘린더 노트","sub":"일진 캘린더 · 주간 회고 · 4개국어","desc":"2027년 1~2월 59일의 일진을 담은 달력과 주간 회고 노트입니다. 4개국어 PDF와 59일 일진 CSV를 함께 제공합니다.","bullets":["4개국어 PDF + 59일 CSV","1~2월 달력 그리드 · 9주 회고","오행별 팁 · 달력 메모"]},"en":{"title":"Yabeom Saju Note 03 · 59-day calendar note for Jan–Feb 2027","sub":"Daily calendar · weekly review · 4 languages","desc":"A calendar covering the 59 days of January and February 2027, with a weekly review notebook. Comes with a four-language PDF and a 59-day CSV.","bullets":["4-language PDF + 59-day CSV","January–February grid · 9 weekly reviews","Tips by element · calendar notes"]},"jp":{"title":"Yabeom Saju Note 03・2027年1〜2月 59日カレンダーノート","sub":"日辰カレンダー・週次振り返り・4言語","desc":"2027年1〜2月の59日分の日辰を収めたカレンダーと週次振り返りノートです。4言語PDFと59日分の日辰CSVを一緒にお届けします。","bullets":["4言語PDF＋59日CSV","1〜2月カレンダーグリッド・9週振り返り","五行別ヒント・カレンダーメモ"]},"es":{"title":"Yabeom Saju Note 03 · Calendario de 59 días ene–feb 2027","sub":"Calendario diario · revisión semanal · 4 idiomas","desc":"Calendario con los 59 días de enero y febrero de 2027 y cuaderno de revisión semanal. Incluye PDF en 4 idiomas y CSV de los 59 días.","bullets":["PDF en 4 idiomas + CSV de 59 días","Cuadrícula de enero y febrero · revisión de 9 semanas","Consejos por elemento · notas de calendario"]}}},{"id":"yabeom-04","cat":"yabeom","link":"https://payhip.com/studiolimai","link_is_url":true,"i18n":{"kr":{"title":"Yabeom 캐릭터 · 12지 월페이퍼 & 스토리 숏폼","sub":"캐릭터 IP · 월페이퍼 · 숏폼 스토리","desc":"부엉이 캐릭터 '야부엉'을 활용한 12지 월페이퍼와 짧은 스토리 숏폼입니다. 브랜드 캐릭터·굿즈·콘텐츠로 확장할 수 있는 IP 패키지입니다.","bullets":["Zodiac 12 월페이퍼 세트","캐릭터 스토리 숏폼 기획","굿즈·디지털 상품 확장"]},"en":{"title":"Yabeom character · 12-zodiac wallpapers and story shorts","sub":"Character IP · wallpapers · short stories","desc":"12-zodiac wallpapers and short story videos featuring the owl character Yabeom. An IP package that can grow into a brand character, goods and content.","bullets":["Zodiac 12 wallpaper set","Character story short plan","Expansion to goods and digital products"]},"jp":{"title":"Yabeom キャラクター・十二支壁紙＆ストーリーショート","sub":"キャラクターIP・壁紙・ショートストーリー","desc":"ふくろうキャラクター「ヤブオン」を使った十二支壁紙と短いストーリーショートです。ブランドキャラクター・グッズ・コンテンツへ展開できるIPパッケージです。","bullets":["Zodiac 12 壁紙セット","キャラクターストーリーショート企画","グッズ・デジタル商品への展開"]},"es":{"title":"Personaje Yabeom · fondos de los 12 signos y videos cortos de historia","sub":"IP de personaje · fondos · historia corta","desc":"Fondos de los 12 signos y videos cortos de historia con el búho Yabeom. Paquete de IP para ampliar a personaje de marca, productos y contenidos.","bullets":["Set de fondos Zodiac 12","Plan de videos cortos de historia","Ampliación a productos y contenido digital"]}}},{"id":"store-01","cat":"store","link":"https://studiolim.booth.pm","link_is_url":true,"i18n":{"kr":{"title":"BOOTH 스토어","sub":"일본어·4개국어 디지털 상품","desc":"일본어 중심의 PDF·템플릿·캘린더를 만나보실 수 있는 공식 스토어입니다. 신규 상품이 꾸준히 입고됩니다.","bullets":["공식 주소: https://studiolim.booth.pm","일본어·4개국어 디지털 상품","PDF · CSV · 템플릿"]},"en":{"title":"BOOTH store","sub":"Digital products in Japanese and 4 languages","desc":"Official store for PDFs, templates and calendars, mainly in Japanese. New items are added regularly.","bullets":["Official URL: https://studiolim.booth.pm","Digital products in Japanese and 4 languages","PDF · CSV · templates"]},"jp":{"title":"BOOTH ストア","sub":"日本語・4言語デジタル商品","desc":"日本語を中心にPDF・テンプレート・カレンダーを購入できる公式ストアです。新商品が随時追加されます。","bullets":["公式URL: https://studiolim.booth.pm","日本語・4言語デジタル商品","PDF・CSV・テンプレート"]},"es":{"title":"Tienda BOOTH","sub":"Productos digitales en japonés y 4 idiomas","desc":"Tienda oficial con PDF, plantillas y calendarios, principalmente en japonés. Se añaden productos nuevos con regularidad.","bullets":["URL oficial: https://studiolim.booth.pm","Productos digitales en japonés y 4 idiomas","PDF · CSV · plantillas"]}}},{"id":"store-02","cat":"store","link":"https://payhip.com/studiolimai","link_is_url":true,"i18n":{"kr":{"title":"Payhip 스토어","sub":"영문·스페인어 디지털 상품","desc":"영문·스페인어 디지털 상품을 판매하는 글로벌 스토어입니다. 단품과 번들을 모두 제공합니다.","bullets":["영문·스페인어 단품·번들","결제 즉시 다운로드","주소: https://payhip.com/studiolimai"]},"en":{"title":"Payhip store","sub":"Digital products in English and Spanish","desc":"Global store for digital products in English and Spanish, with single items and bundles.","bullets":["English and Spanish singles and bundles","Instant download after payment","URL: https://payhip.com/studiolimai"]},"jp":{"title":"Payhip ストア","sub":"英語・スペイン語デジタル商品","desc":"英語・スペイン語のデジタル商品を販売するグローバルストアです。単品もバンドルも用意しています。","bullets":["英語・スペイン語の単品・バンドル","決済後すぐダウンロード","URL: https://payhip.com/studiolimai"]},"es":{"title":"Tienda Payhip","sub":"Productos digitales en inglés y español","desc":"Tienda global de productos digitales en inglés y español. Hay piezas individuales y paquetes.","bullets":["Individuales y paquetes en inglés y español","Descarga inmediata tras el pago","URL: https://payhip.com/studiolimai"]}}},{"id":"store-03","cat":"store","link":"https://studiolimai.gumroad.com","link_is_url":true,"i18n":{"kr":{"title":"Gumroad 스토어","sub":"영문 번들·단품","desc":"영문권 크리에이터·소상공인을 위한 템플릿과 번들을 판매합니다.","bullets":["영문 번들·단품","템플릿·트래커·캘린더","주소: https://studiolimai.gumroad.com"]},"en":{"title":"Gumroad store","sub":"English bundles and singles","desc":"Templates and bundles in English for creators and small businesses.","bullets":["English bundles and singles","Templates · trackers · calendars","URL: https://studiolimai.gumroad.com"]},"jp":{"title":"Gumroad ストア","sub":"英語バンドル・単品","desc":"英語圏のクリエイター・小規模店舗向けのテンプレートとバンドルを販売しています。","bullets":["英語バンドル・単品","テンプレート・トラッカー・カレンダー","URL: https://studiolimai.gumroad.com"]},"es":{"title":"Tienda Gumroad","sub":"Paquetes e individuales en inglés","desc":"Vendemos plantillas y paquetes en inglés para creadores y pequeños negocios.","bullets":["Paquetes e individuales en inglés","Plantillas · seguimiento · calendarios","URL: https://studiolimai.gumroad.com"]}}},{"id":"store-04","cat":"store","link":"https://kmong.com/gig/978698","link_is_url":true,"i18n":{"kr":{"title":"크몽","sub":"국내 서비스 패키지 · 3단 구성","desc":"숏폼·리브랜딩·썸네일 등 국내 서비스 패키지를 크몽에서 주문하실 수 있습니다.","bullets":["3단 패키지 (STANDARD·DELUXE·PREMIUM)","국내 결제 · 플랫폼 보호","주소: https://kmong.com/gig/978698"]},"en":{"title":"Kmong","sub":"Korean service packages · 3 tiers","desc":"Order Korean service packages for short-form video, brand refresh, thumbnails and more on Kmong.","bullets":["3 tiers (STANDARD · DELUXE · PREMIUM)","Local payment and platform protection","URL: https://kmong.com/gig/978698"]},"jp":{"title":"クモン（Kmong）","sub":"韓国国内サービスパッケージ・3段構成","desc":"ショート動画・リブランディング・サムネイルなど、韓国国内向けサービスパッケージをご注文いただけます。","bullets":["3段パッケージ（STANDARD・DELUXE・PREMIUM）","国内決済・プラットフォーム保護","URL: https://kmong.com/gig/978698"]},"es":{"title":"Kmong","sub":"Paquetes de servicio en Corea · 3 niveles","desc":"Pide paquetes de servicio en Corea para videos cortos, rediseño de marca, miniaturas y más.","bullets":["3 niveles (STANDARD · DELUXE · PREMIUM)","Pago local y protección de plataforma","URL: https://kmong.com/gig/978698"]}}},{"id":"store-05","cat":"store","link":"https://soomgo.com/profile/users/19621598","link_is_url":true,"i18n":{"kr":{"title":"숨고","sub":"맞춤 견적 · 요청서 기반 상담","desc":"요청서를 남기시면 범위를 확인해 맞춤 견적을 보내 드립니다. 현장 촬영 가이드 옵션도 문의하실 수 있습니다.","bullets":["요청서 기반 맞춤 견적","숨고페이 결제 · 안전거래","주소: https://soomgo.com/profile/users/19621598"]},"en":{"title":"Soomgo","sub":"Custom quote · request-based consultation","desc":"Send a request and we will review the scope and send a custom quote. You can also ask about the on-site filming guide option.","bullets":["Custom quote from your request","Soomgo Pay payment and safe transaction","URL: https://soomgo.com/profile/users/19621598"]},"jp":{"title":"スムゴ（Soomgo）","sub":"オーダーメイド見積・依頼書ベースの相談","desc":"依頼書を送っていただければ範囲を確認し、お見積りをご案内します。現場撮影ガイドのオプションもご相談いただけます。","bullets":["依頼書ベースのオーダーメイド見積","Soomgo Pay決済・安全取引","URL: https://soomgo.com/profile/users/19621598"]},"es":{"title":"Soomgo","sub":"Presupuesto a medida · consulta por solicitud","desc":"Si envías una solicitud, revisamos el alcance y enviamos un presupuesto a medida. También puedes consultar la opción de guía de grabación en sitio.","bullets":["Presupuesto a medida según solicitud","Pago con Soomgo Pay y transacción segura","URL: https://soomgo.com/profile/users/19621598"]}}}],"cats":["shorts","brandfilm","yabeom","store"],"catKeys":{"shorts":"catShorts","brandfilm":"catBrand","yabeom":"catYabeom","store":"catStore"},"steps":[["step1Title","step1Desc"],["step2Title","step2Desc"],["step3Title","step3Desc"],["step4Title","step4Desc"],["step5Title","step5Desc"]]};
+  var LS_KEY = "studioLimHubLang";
+  var ICON_COPY = "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"9\" width=\"11\" height=\"11\" rx=\"2\"/><path d=\"M5 15V6a2 2 0 0 1 2-2h9\"/></svg>";
+  var $ = function(s, r){ return (r || document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var lang = "kr";
+  var currentProject = null;
+  var lastFocus = null;
+  var toastTimer = null;
+
+  function t(key){
+    var row = HUB.ui[key];
+    return (row && (row[lang] || row.kr)) || "";
+  }
+  function el(tag, cls, text){
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined && text !== null) n.textContent = text;
+    return n;
+  }
+  function pad2(n){ return (n < 10 ? "0" : "") + n; }
+
+  function applyStatic(){
+    document.documentElement.lang = HUB.htmlLang[lang];
+    document.title = t("docTitle");
+    $$("[data-i18n]").forEach(function(n){
+      var k = n.getAttribute("data-i18n");
+      if (HUB.ui[k]) n.textContent = t(k);
+    });
+    $$(".lang-btn").forEach(function(b){
+      b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+    });
+    var nav = $(".nav");
+    if (nav) nav.setAttribute("aria-label", t("navLabel"));
+    var langs = $(".langs");
+    if (langs) langs.setAttribute("aria-label", t("langLabel"));
+    var mc = $("#modalClose");
+    if (mc) mc.setAttribute("aria-label", t("close"));
+  }
+
+  function renderBadges(){
+    var box = $("#heroBadges");
+    box.textContent = "";
+    ["badge1", "badge2", "badge3", "badge4"].forEach(function(k){
+      box.appendChild(el("li", "", t(k)));
+    });
+  }
+
+  function renderStats(){
+    var box = $("#heroStats");
+    box.textContent = "";
+    for (var i = 1; i <= 4; i++){
+      var d = el("div", "stat");
+      d.appendChild(el("span", "stat-num", t("stat" + i + "Num")));
+      d.appendChild(el("span", "stat-label", t("stat" + i + "Label")));
+      box.appendChild(d);
+    }
+  }
+
+  function projectCard(p){
+    var L = p.i18n[lang] || p.i18n.kr;
+    var card = el("article", "card");
+    card.setAttribute("data-id", p.id);
+    var top = el("div", "card-top");
+    top.appendChild(el("span", "pill", t(HUB.catKeys[p.cat])));
+    var cb = el("button", "ic-copy");
+    cb.type = "button";
+    cb.setAttribute("data-copy", p.link);
+    cb.setAttribute("aria-label", t("copyLink") + ": " + L.title);
+    cb.innerHTML = ICON_COPY;
+    top.appendChild(cb);
+    card.appendChild(top);
+    card.appendChild(el("h4", "card-title", L.title));
+    card.appendChild(el("p", "card-sub", L.sub));
+    card.appendChild(el("p", "card-desc", L.desc));
+    var foot = el("div", "card-foot");
+    foot.appendChild(el("code", "tok", p.link));
+    var more = el("button", "more");
+    more.type = "button";
+    more.appendChild(document.createTextNode(t("open") + " "));
+    var arr = el("span", "arrow", "→");
+    arr.setAttribute("aria-hidden", "true");
+    more.appendChild(arr);
+    foot.appendChild(more);
+    card.appendChild(foot);
+    card.addEventListener("click", function(ev){
+      if (ev.target && ev.target.closest && ev.target.closest(".ic-copy")) return;
+      openModal(p.id);
+    });
+    return card;
+  }
+
+  function renderWork(){
+    var wrap = $("#workGroups");
+    wrap.textContent = "";
+    HUB.cats.forEach(function(cat, idx){
+      var group = el("div", "work-group");
+      var head = el("div", "group-head");
+      head.appendChild(el("span", "group-no", pad2(idx + 1)));
+      head.appendChild(el("h3", "group-title", t(HUB.catKeys[cat])));
+      group.appendChild(head);
+      var grid = el("div", "grid");
+      HUB.projects.forEach(function(p){
+        if (p.cat === cat) grid.appendChild(projectCard(p));
+      });
+      group.appendChild(grid);
+      wrap.appendChild(group);
+    });
+  }
+
+  function renderProcess(){
+    var box = $("#steps");
+    box.textContent = "";
+    HUB.steps.forEach(function(s, i){
+      var item = el("div", "step");
+      item.appendChild(el("span", "step-no", pad2(i + 1)));
+      item.appendChild(el("h4", "step-title", t(s[0])));
+      item.appendChild(el("p", "step-desc", t(s[1])));
+      box.appendChild(item);
+    });
+    var d = $("#draftBox");
+    d.textContent = "";
+    d.appendChild(el("h3", "draft-title", t("draftTitle")));
+    d.appendChild(el("p", "draft-body", t("draftBody")));
+    var cols = el("div", "draft-cols");
+    var inc = el("div", "draft-col");
+    inc.appendChild(el("span", "draft-tag inc-tag", t("inclLabel")));
+    var ul1 = el("ul");
+    ["incl1", "incl2", "incl3"].forEach(function(k){ ul1.appendChild(el("li", "", t(k))); });
+    inc.appendChild(ul1);
+    var exc = el("div", "draft-col");
+    exc.appendChild(el("span", "draft-tag exc-tag", t("exclLabel")));
+    var ul2 = el("ul");
+    ["excl1", "excl2"].forEach(function(k){ ul2.appendChild(el("li", "", t(k))); });
+    exc.appendChild(ul2);
+    cols.appendChild(inc);
+    cols.appendChild(exc);
+    d.appendChild(cols);
+  }
+
+  function renderFaq(){
+    var box = $("#faqList");
+    box.textContent = "";
+    HUB.faq.forEach(function(f, i){
+      var L = f[lang] || f.kr;
+      var det = document.createElement("details");
+      det.className = "faq-item";
+      var sum = document.createElement("summary");
+      sum.appendChild(el("span", "faq-no", pad2(i + 1)));
+      sum.appendChild(el("span", "faq-q", L.q));
+      det.appendChild(sum);
+      det.appendChild(el("p", "faq-a", L.a));
+      box.appendChild(det);
+    });
+  }
+
+  function fillModal(p){
+    var L = p.i18n[lang] || p.i18n.kr;
+    $("#mCat").textContent = t(HUB.catKeys[p.cat]) + " · " + t(p.link_is_url ? "linkReal" : "linkToken");
+    $("#mTitle").textContent = L.title;
+    $("#mSub").textContent = L.sub;
+    $("#mDesc").textContent = L.desc;
+    $("#mDeliverLabel").textContent = t("mDeliver");
+    var ul = $("#mBullets");
+    ul.textContent = "";
+    L.bullets.forEach(function(b){ ul.appendChild(el("li", "", b)); });
+    $("#mLinkLabel").textContent = t("mLink");
+    var codeEl = $("#mLinkVal");
+    var real = $("#mLinkReal");
+    if (p.link_is_url){
+      codeEl.hidden = true;
+      real.hidden = false;
+      real.href = p.link;
+      real.textContent = p.link;
+    } else {
+      real.hidden = true;
+      real.removeAttribute("href");
+      real.textContent = "";
+      codeEl.hidden = false;
+      codeEl.textContent = p.link;
+    }
+    var copyBtn = $("#mCopy");
+    copyBtn.setAttribute("data-copy", p.link);
+    var copySpan = copyBtn.querySelector("[data-i18n]");
+    if (copySpan) copySpan.textContent = t("copy");
+    $("#mNote").textContent = t("mNote");
+    $("#mCta").textContent = t("mCta");
+    $("#modalClose").setAttribute("aria-label", t("close"));
+  }
+
+  function openModal(id){
+    var p = null;
+    for (var i = 0; i < HUB.projects.length; i++){
+      if (HUB.projects[i].id === id){ p = HUB.projects[i]; break; }
+    }
+    if (!p) return;
+    currentProject = p;
+    fillModal(p);
+    var m = $("#modal");
+    m.hidden = false;
+    document.body.classList.add("lock");
+    lastFocus = document.activeElement;
+    var mc = $("#modalClose");
+    if (mc) mc.focus();
+  }
+
+  function closeModal(){
+    var m = $("#modal");
+    if (!m || m.hidden) return;
+    m.hidden = true;
+    document.body.classList.remove("lock");
+    currentProject = null;
+    if (lastFocus && lastFocus.focus){ try{ lastFocus.focus(); }catch(err){} }
+  }
+
+  function showToast(msg){
+    var box = $("#toast");
+    box.textContent = msg;
+    box.hidden = false;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ box.hidden = true; }, 2600);
+  }
+
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return !!ok;
+    } catch (err){ return false; }
+  }
+
+  function doCopy(text){
+    if (!text) return;
+    var done = function(ok){ showToast(ok ? t("copied") : t("copyFailed")); };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+
+  function setLang(next, persist){
+    if (HUB.langs.indexOf(next) === -1) next = "kr";
+    lang = next;
+    if (persist !== false){
+      try{ localStorage.setItem(LS_KEY, lang); }catch(err){}
+    }
+    applyStatic();
+    renderBadges();
+    renderStats();
+    renderWork();
+    renderProcess();
+    renderFaq();
+    if (currentProject) fillModal(currentProject);
+  }
+
+  function boot(){
+    var saved = "kr";
+    try{
+      var s = localStorage.getItem(LS_KEY);
+      if (s && HUB.langs.indexOf(s) !== -1) saved = s;
+    }catch(err){}
+    setLang(saved, false);
+
+    $$(".lang-btn").forEach(function(b){
+      b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang"), true); });
+    });
+    document.addEventListener("click", function(ev){
+      var target = ev.target;
+      if (!target || !target.closest) return;
+      var cp = target.closest("[data-copy]");
+      if (cp){
+        ev.preventDefault();
+        ev.stopPropagation();
+        doCopy(cp.getAttribute("data-copy"));
+        return;
+      }
+      var closer = target.closest("[data-close]");
+      if (closer) closeModal();
+    });
+    $("#modalClose").addEventListener("click", closeModal);
+    $("#mCta").addEventListener("click", function(ev){
+      ev.preventDefault();
+      closeModal();
+      var c = document.getElementById("contact");
+      if (c && c.scrollIntoView) c.scrollIntoView({behavior: "smooth", block: "start"});
+    });
+    document.addEventListener("keydown", function(ev){
+      if (ev.key === "Escape") closeModal();
+    });
+    $("#inquiryBtn").addEventListener("click", function(){ doCopy(t("inquiryTemplate")); });
+  }
+
+  if (document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})();
+</script>
+</body>
+</html>
