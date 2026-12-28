@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>YABEOM · K-BaZi / 四柱推命 / Carta Natal & BaZi</title>
+<meta name="description" content="YABEOM — Four Pillars (BaZi) wealth & execution reading. Free 5-second reading in English, 日本語, Español and 한국어.">
+<style>
+body{margin:0;background:#0c1026;color:#f2e8d2;font-family:Georgia,'Times New Roman',serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px}
+a.btn{display:inline-block;margin:6px;padding:14px 22px;border-radius:999px;border:1px solid #e3ae58;color:#e3ae58;text-decoration:none;font-size:18px}
+a.btn.p{background:#e3ae58;color:#1a1408;font-weight:700}
+h1{font-size:30px;margin:0 0 8px}p{color:#a7a2c0;margin:0 0 22px}
+</style>
+</head>
+<body>
+<main>
+<h1>YABEOM · Four Pillars · Wealth &amp; Execution</h1>
+<p>Choose your language · 言語を選択 · Elige tu idioma · 언어를 선택하세요</p>
+<div>
+<a class="btn p" href="en/">English</a>
+<a class="btn" href="ja/">日本語</a>
+<a class="btn" href="es/">Español</a>
+<a class="btn" href="ko/">한국어</a>
+</div>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search).get('lang');
+  var map = {en:'en', ja:'ja', jp:'ja', es:'es', ko:'ko', kr:'ko'};
+  var pick = q && map[q.toLowerCase()];
+  if (!pick) {
+    var langs = navigator.languages || [navigator.language || 'en'];
+    for (var i = 0; i < langs.length && !pick; i++) {
+      var l = String(langs[i]).toLowerCase();
+      if (l.indexOf('ko') === 0) pick = 'ko';
+      else if (l.indexOf('ja') === 0) pick = 'ja';
+      else if (l.indexOf('es') === 0) pick = 'es';
+      else if (l.indexOf('en') === 0) pick = 'en';
+    }
+  }
+  if (pick) location.replace(pick + '/' + location.search.replace(/([?&])lang=[^&]*&?/, '$1').replace(/[?&]$/, ''));
+})();
+</script>
+</main>
+</body>
+</html>
