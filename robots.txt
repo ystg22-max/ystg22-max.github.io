@@ -1,5 +1,6 @@
-# robots.txt — 스튜디오 림 정적 HTML 5부작 배포용 (deploy_5pack_builder.py 자동 생성)
-# 공개 4종(index.html · bio.html · brief.html · calc.html)은 검색 색인을 허용합니다.
-# kpi.html 은 기본 빌드의 dist/ 에서 제외됩니다.
+# robots.txt — 스튜디오 림 공개 사이트 (deploy_5pack_builder.py · gsc_low_ctr_loop.py)
+# 공개 페이지 전체 색인 허용 · kpi.html 등 내부 페이지는 배포하지 않습니다.
 User-agent: *
 Allow: /
+
+Sitemap: https://ystg22-max.github.io/sitemap.xml
