@@ -1338,9 +1338,9 @@ if (typeof window !== 'undefined') window.YBG = YBG;
     var tx = $('lead-thanks-text');
     if (tx) tx.textContent = L.lead.thanks;
     $('lead-thanks').hidden = false;
-    track('lead_submit', { source: 'result_top' });
+    // One event only here: a second immediate gtag event can be dropped when window.open backgrounds the tab.
+    track('lead_submit', { source: 'result_top', which: 'lead_top' });
     if (url && url !== '#') {
-      track('click_lead', { which: 'lead_top' });
       window.open(url, '_blank', 'noopener');
     }
   }
