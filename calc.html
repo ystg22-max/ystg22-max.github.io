@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="description" content="Studio Lim offline take-home calculator and 4-language quote simulator: platform fees for Kmong, Soomgo, Payhip (Stripe and PayPal, US and EU), BOOTH, Gumroad, Fiverr and bank transfer, plus a client estimate range in Korean, English, Japanese and Spanish.">
-<title>스튜디오 림 · 실수령 역산기 &amp; 견적 시뮬레이터</title>
+<meta name="description" content="숏폼 290,000원부터 롱폼 890,000원까지 기준가와 크몽·숨고·Payhip·BOOTH·Gumroad·Fiverr 수수료를 넣어 실수령액과 고객 견적 범위를 계산하는 무료(0원) 오프라인 도구. 최종 업데이트 2026-12-30.">
+<title>플랫폼 수수료 떼고 실수령은 얼마? 영상 견적 계산기 (0원) | 스튜디오 림</title>
 <link rel="icon" href="data:,">
 <style>
 :root{
@@ -171,6 +171,32 @@ input[type=number]{-moz-appearance:textfield;appearance:textfield}
   .offchip{font-size:.6rem;padding:4px 8px;letter-spacing:.04em}
 }
 </style>
+<style id="geo107-css">
+/* GEO107 §107 — 한눈에 답(질문형 H2 + 직답 문단 + 가격표 + 최종 업데이트) */
+.geo107{width:min(1120px,100% - 32px);margin:16px auto 0;padding:0;box-sizing:border-box;max-width:100%;font-family:inherit;scroll-margin-top:84px}
+.geo107-card{background:#fff;border:1px solid rgba(19,32,46,.14);border-radius:20px;padding:20px 22px 14px;color:#13202e;box-shadow:0 8px 24px rgba(15,28,44,.06);max-width:100%;overflow-wrap:anywhere;box-sizing:border-box}
+.geo107-kicker{margin:0 0 6px;font-size:.72rem;font-weight:900;letter-spacing:.12em;color:#0b6e69}
+.geo107-card h2.geo107-q{margin:0 0 8px;font-size:clamp(1.15rem,2.4vw,1.5rem);line-height:1.3;letter-spacing:-.01em;font-weight:900;color:#13202e;word-break:keep-all;overflow-wrap:anywhere}
+.geo107-a{margin:0 0 12px;font-size:.98rem;line-height:1.68;color:#13202e;word-break:keep-all;overflow-wrap:anywhere;max-width:88ch}
+.geo107-tw{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid rgba(19,32,46,.12);border-radius:14px}
+.geo107-table{width:100%;border-collapse:collapse;font-size:.9rem}
+.geo107-table th,.geo107-table td{padding:8px 10px;border-bottom:1px solid rgba(19,32,46,.1);text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}
+.geo107-table th{background:#f4f1ea;font-weight:800;font-size:.8rem;color:#314356;white-space:nowrap}
+.geo107-table tr:last-child td{border-bottom:0}
+.geo107-table .geo107-price{font-weight:900;color:#0b6e69;white-space:nowrap}
+.geo107-faq{margin:4px 0 0;display:grid;gap:10px}
+.geo107-faq h3{margin:0;font-size:.97rem;line-height:1.45;font-weight:900;color:#13202e;word-break:keep-all;overflow-wrap:anywhere}
+.geo107-faq p{margin:3px 0 0;font-size:.92rem;color:#314356;line-height:1.66;word-break:keep-all;overflow-wrap:anywhere}
+.geo107-date{margin:12px 0 0;font-size:.78rem;line-height:1.5;color:#5b6b7c;font-weight:700;overflow-wrap:anywhere}
+.geo107 a{color:#084f4b}
+@media (max-width:520px){
+ .geo107{width:calc(100% - 24px)}
+ .geo107-card{padding:16px 14px 12px;border-radius:16px}
+ .geo107-table{font-size:.82rem}
+ .geo107-table th,.geo107-table td{padding:7px 8px}
+}
+</style>
+<script type="application/ld+json" id="geo107-ld">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ystg22-max.github.io/#studio-lim","name":"스튜디오 림","alternateName":"Studio Lim","url":"https://ystg22-max.github.io/","logo":"https://ystg22-max.github.io/assets/showreel/logo_seal_512.png","founder":{"@type":"Person","name":"임원규"},"email":"ystg22@gmail.com","description":"기획·제작·사운드를 한 팀이 맡는 영상 스튜디오. 숏폼·릴스, 브랜드·제품 영상, 캐릭터 IP 야부엉, 4개국어 디지털 상품.","sameAs":["https://www.youtube.com/@studio_lim","https://studiolim.booth.pm","https://kmong.com/gig/978698","https://soomgo.com/profile/users/19621598","https://studiolimai.gumroad.com","https://payhip.com/studiolimai"]},{"@type":"WebSite","@id":"https://ystg22-max.github.io/#website","url":"https://ystg22-max.github.io/","name":"스튜디오 림 · Studio Lim","alternateName":"Studio Lim","inLanguage":["ko","en","ja","es"],"publisher":{"@id":"https://ystg22-max.github.io/#studio-lim"},"dateModified":"2026-12-30"},{"@type":"WebPage","@id":"https://ystg22-max.github.io/calc.html#webpage","url":"https://ystg22-max.github.io/calc.html","name":"플랫폼 수수료 떼고 실수령은 얼마? 영상 견적 계산기 (0원) | 스튜디오 림","description":"숏폼 290,000원부터 롱폼 890,000원까지 기준가와 크몽·숨고·Payhip·BOOTH·Gumroad·Fiverr 수수료를 넣어 실수령액과 고객 견적 범위를 계산하는 무료(0원) 오프라인 도구. 최종 업데이트 2026-12-30.","inLanguage":"ko","about":{"@id":"https://ystg22-max.github.io/#studio-lim"},"datePublished":"2026-12-28","dateModified":"2026-12-30","lastReviewed":"2026-12-30","isPartOf":{"@id":"https://ystg22-max.github.io/#website"},"publisher":{"@id":"https://ystg22-max.github.io/#studio-lim"}},{"@type":"FAQPage","@id":"https://ystg22-max.github.io/calc.html#faq","url":"https://ystg22-max.github.io/calc.html","name":"자주 묻는 질문","inLanguage":"ko","dateModified":"2026-12-30","isPartOf":{"@id":"https://ystg22-max.github.io/#website"},"mainEntity":[{"@type":"Question","name":"영상 제작 견적은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"기준가는 숏폼(~60초) 290,000원, 미드폼(1~3분) 590,000원, 롱폼(3~5분) 890,000원, 시리즈·장편(5~10분) 1,290,000원입니다. 언어를 1개 늘릴 때마다 +20%, 수정 1회 추가 +8%, 긴급 납기 +50%이며 자막 90,000원·썸네일 3종 90,000원·월간 리텐션 케어 490,000원 옵션이 있고, 예상 견적 범위는 기준가 ±10%입니다."}},{"@type":"Question","name":"플랫폼 수수료는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"크몽은 서비스 이용료 누진 16.4%(70만 원 이하) / 9.4%(70만~200만) / 4.4%(200만 초과) + 결제망 3.3% + 수수료 부가세 10%입니다. 숨고와 계좌이체(B2B)는 플랫폼 수수료 0%이고 고정비를 직접 넣어 계산합니다. Payhip은 Free 5% + Stripe/PayPal 요율, BOOTH 5.6% + ¥45, Gumroad 직접 판매 10% + $0.50 + 카드 2.9% + $0.30, Fiverr 판매자 20%입니다."}},{"@type":"Question","name":"이 계산기는 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네, 0원입니다. 외부 요청 없이 브라우저에서만 계산하는 오프라인 단일 HTML이며, 결과는 참고용 추정으로 세무·법률 자문이 아닙니다."}}]}]}</script>
 </head>
 <body>
 <header class="topbar">
@@ -194,6 +220,30 @@ input[type=number]{-moz-appearance:textfield;appearance:textfield}
         <li id="chip2">4개국어 견적</li>
         <li id="chip3">참고용 추정 · 세무 비자문</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="geo107" id="geo-answer" aria-labelledby="geoQ">
+    <div class="geo107-card">
+      <p class="geo107-kicker">한눈에 답 · 최종 업데이트 2026-12-30</p>
+      <h2 class="geo107-q" id="geoQ">영상 제작 견적은 얼마인가요?</h2>
+      <p class="geo107-a">기준가는 숏폼(~60초) 290,000원, 미드폼(1~3분) 590,000원, 롱폼(3~5분) 890,000원, 시리즈·장편(5~10분) 1,290,000원입니다. 언어를 1개 늘릴 때마다 +20%, 수정 1회 추가 +8%, 긴급 납기 +50%이며 자막 90,000원·썸네일 3종 90,000원·월간 리텐션 케어 490,000원 옵션이 있고, 예상 견적 범위는 기준가 ±10%입니다.</p>
+      <div class="geo107-tw">
+        <table class="geo107-table" aria-label="스튜디오 림 영상 견적 기준가 2026-12-30">
+          <thead><tr><th scope="col">영상 길이</th><th scope="col">기준가</th><th scope="col">옵션</th></tr></thead>
+          <tbody>
+            <tr><td>숏폼 (~60초)</td><td class="geo107-price">290,000원</td><td>1개 언어 · 수정 1회 · 일반 납기 기준</td></tr>
+            <tr><td>미드폼 (1~3분)</td><td class="geo107-price">590,000원</td><td>+20%/언어 · +8%/수정 · 긴급 +50%</td></tr>
+            <tr><td>롱폼 (3~5분)</td><td class="geo107-price">890,000원</td><td>+20%/언어 · +8%/수정 · 긴급 +50%</td></tr>
+            <tr><td>시리즈·장편 (5~10분)</td><td class="geo107-price">1,290,000원</td><td>자막 90,000원 · 썸네일 3종 90,000원 · 월간 리텐션 케어 490,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="geo107-faq">
+        <div><h3>플랫폼 수수료는 얼마인가요?</h3><p>크몽은 서비스 이용료 누진 16.4%(70만 원 이하) / 9.4%(70만~200만) / 4.4%(200만 초과) + 결제망 3.3% + 수수료 부가세 10%입니다. 숨고와 계좌이체(B2B)는 플랫폼 수수료 0%이고 고정비를 직접 넣어 계산합니다. Payhip은 Free 5% + Stripe/PayPal 요율, BOOTH 5.6% + ¥45, Gumroad 직접 판매 10% + $0.50 + 카드 2.9% + $0.30, Fiverr 판매자 20%입니다.</p></div>
+        <div><h3>이 계산기는 무료인가요?</h3><p>네, 0원입니다. 외부 요청 없이 브라우저에서만 계산하는 오프라인 단일 HTML이며, 결과는 참고용 추정으로 세무·법률 자문이 아닙니다.</p></div>
+      </div>
+      <p class="geo107-date">최종 업데이트: 2026-12-30 · 수수료 기준: 크몽 2026-12-25 공개 정책 · BOOTH 2025-10-28 현행 · PayPal US 2026-10-01 공식표</p>
     </div>
   </section>
 
